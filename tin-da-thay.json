@@ -111,7 +111,6 @@
    "urn:uuid:82743428-96fa-4f1a-a3c3-0848b781461b"
   ],
   "gematsu": [
-   "https://www.gematsu.com/?p=1086429",
    "https://www.gematsu.com/?p=1086562",
    "https://www.gematsu.com/?p=1086486",
    "https://www.gematsu.com/?p=1086460",
@@ -410,11 +409,10 @@
    "https://www.gematsu.com/?p=1089813",
    "https://www.gematsu.com/?p=1089812",
    "https://www.gematsu.com/?p=1089811",
-   "https://www.gematsu.com/?p=1089774"
+   "https://www.gematsu.com/?p=1089774",
+   "https://www.gematsu.com/?p=1089841"
   ],
   "pushsquare": [
-   "https://www.pushsquare.com/#article-208406",
-   "https://www.pushsquare.com/#article-208418",
    "https://www.pushsquare.com/#article-208384",
    "https://www.pushsquare.com/#article-208424",
    "https://www.pushsquare.com/#article-208426",
@@ -712,10 +710,11 @@
    "https://www.pushsquare.com/#article-209713",
    "https://www.pushsquare.com/#article-209730",
    "https://www.pushsquare.com/#article-209747",
-   "https://www.pushsquare.com/#article-209696"
+   "https://www.pushsquare.com/#article-209696",
+   "https://www.pushsquare.com/#article-209630",
+   "https://www.pushsquare.com/#article-209697"
   ],
   "pslifestyle": [
-   "https://www.playstationlifestyle.net/?p=937699",
    "https://www.playstationlifestyle.net/?p=937704",
    "https://www.playstationlifestyle.net/?p=937705",
    "https://www.playstationlifestyle.net/?p=937707",
@@ -1014,7 +1013,8 @@
    "https://www.playstationlifestyle.net/?p=939966",
    "https://www.playstationlifestyle.net/?p=940106",
    "https://www.playstationlifestyle.net/?p=940107",
-   "https://www.playstationlifestyle.net/?p=940074"
+   "https://www.playstationlifestyle.net/?p=940074",
+   "https://www.playstationlifestyle.net/?p=940061"
   ],
   "billbil": [
    "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3mxjn2i36ss2y",
@@ -1062,7 +1062,6 @@
  },
  "deals_ds": {
   "en-US": [
-   5517,
    5516,
    5517,
    5517,
@@ -1073,10 +1072,10 @@
    5498,
    5498,
    5497,
+   5501,
    5501
   ],
   "en-SG": [
-   3227,
    3227,
    3228,
    3230,
@@ -1087,6 +1086,7 @@
    3214,
    3214,
    3214,
+   3215,
    3215
   ]
  },
@@ -1113,5 +1113,5 @@
   "Tomb Raider IV-VI Remastered PS4 & PS5"
  ],
  "cho_gui": [],
- "lan_goi_viet": "2026-11-28T16:27:28+07:00"
+ "lan_goi_viet": "2026-11-29T00:45:08+07:00"
 }
