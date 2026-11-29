@@ -413,8 +413,6 @@
    "https://www.gematsu.com/?p=1089841"
   ],
   "pushsquare": [
-   "https://www.pushsquare.com/#article-208384",
-   "https://www.pushsquare.com/#article-208424",
    "https://www.pushsquare.com/#article-208426",
    "https://www.pushsquare.com/#article-208316",
    "https://www.pushsquare.com/#article-208430",
@@ -712,7 +710,9 @@
    "https://www.pushsquare.com/#article-209747",
    "https://www.pushsquare.com/#article-209696",
    "https://www.pushsquare.com/#article-209630",
-   "https://www.pushsquare.com/#article-209697"
+   "https://www.pushsquare.com/#article-209697",
+   "https://www.pushsquare.com/#article-209758",
+   "https://www.pushsquare.com/#article-209757"
   ],
   "pslifestyle": [
    "https://www.playstationlifestyle.net/?p=937704",
@@ -1065,7 +1065,6 @@
    5517,
    5517,
    5517,
-   5517,
    5504,
    5496,
    5498,
@@ -1073,10 +1072,10 @@
    5497,
    5501,
    5501,
+   5502,
    5502
   ],
   "en-SG": [
-   3228,
    3230,
    3223,
    3222,
@@ -1085,6 +1084,7 @@
    3214,
    3214,
    3214,
+   3215,
    3215,
    3215,
    3215
@@ -1113,5 +1113,5 @@
   "Tomb Raider IV-VI Remastered PS4 & PS5"
  ],
  "cho_gui": [],
- "lan_goi_viet": "2026-11-29T05:59:13+07:00"
+ "lan_goi_viet": "2026-11-29T10:40:34+07:00"
 }
