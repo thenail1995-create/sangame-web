@@ -111,7 +111,6 @@
    "urn:uuid:82743428-96fa-4f1a-a3c3-0848b781461b"
   ],
   "gematsu": [
-   "https://www.gematsu.com/?p=1086460",
    "https://www.gematsu.com/?p=1086543",
    "https://www.gematsu.com/?p=1086455",
    "https://www.gematsu.com/?p=1086434",
@@ -410,7 +409,8 @@
    "https://www.gematsu.com/?p=1089774",
    "https://www.gematsu.com/?p=1089841",
    "https://www.gematsu.com/?p=1089855",
-   "https://www.gematsu.com/?p=1089845"
+   "https://www.gematsu.com/?p=1089845",
+   "https://www.gematsu.com/?p=1089883"
   ],
   "pushsquare": [
    "https://www.pushsquare.com/#article-208316",
@@ -1062,7 +1062,6 @@
  },
  "deals_ds": {
   "en-US": [
-   5517,
    5504,
    5496,
    5498,
@@ -1073,11 +1072,11 @@
    5502,
    5502,
    5502,
+   5502,
    5502
   ],
   "en-SG": [
    3222,
-   3222,
    3215,
    3214,
    3214,
@@ -1087,6 +1086,7 @@
    3215,
    3215,
    3215,
+   6286,
    6286
   ]
  },
