@@ -91,7 +91,8 @@
    "urn:uuid:ccc8395a-29a0-4e4c-970f-b51d2a36e843",
    "urn:uuid:82743428-96fa-4f1a-a3c3-0848b781461b",
    "urn:uuid:31b9bc77-9bab-4c4f-874d-413ed00c3970",
-   "urn:uuid:584c02a7-5c65-49c2-9756-530cb34cc279"
+   "urn:uuid:584c02a7-5c65-49c2-9756-530cb34cc279",
+   "urn:uuid:579cbe1c-dfde-45c5-b57a-2654b3c7d48e"
   ],
   "blog-ps-plus": [
    "urn:uuid:5cc47342-747d-43a6-b9e6-118708bc3067",
@@ -111,14 +112,6 @@
    "urn:uuid:82743428-96fa-4f1a-a3c3-0848b781461b"
   ],
   "gematsu": [
-   "https://www.gematsu.com/?p=1086455",
-   "https://www.gematsu.com/?p=1086434",
-   "https://www.gematsu.com/?p=1086537",
-   "https://www.gematsu.com/?p=1008135",
-   "https://www.gematsu.com/?p=1086482",
-   "https://www.gematsu.com/?p=1086446",
-   "https://www.gematsu.com/?p=1086533",
-   "https://www.gematsu.com/?p=1086607",
    "https://www.gematsu.com/?p=1086613",
    "https://www.gematsu.com/?p=1086582",
    "https://www.gematsu.com/?p=1086144",
@@ -410,27 +403,17 @@
    "https://www.gematsu.com/?p=1089855",
    "https://www.gematsu.com/?p=1089845",
    "https://www.gematsu.com/?p=1089883",
-   "https://www.gematsu.com/?p=1089894"
+   "https://www.gematsu.com/?p=1089894",
+   "https://www.gematsu.com/?p=1090019",
+   "https://www.gematsu.com/?p=1090004",
+   "https://www.gematsu.com/?p=1090000",
+   "https://www.gematsu.com/?p=1089995",
+   "https://www.gematsu.com/?p=1089989",
+   "https://www.gematsu.com/?p=1089948",
+   "https://www.gematsu.com/?p=1089938",
+   "https://www.gematsu.com/?p=1089943"
   ],
   "pushsquare": [
-   "https://www.pushsquare.com/#article-208430",
-   "https://www.pushsquare.com/#article-208431",
-   "https://www.pushsquare.com/#article-208435",
-   "https://www.pushsquare.com/#article-208436",
-   "https://www.pushsquare.com/#article-208374",
-   "https://www.pushsquare.com/#article-208440",
-   "https://www.pushsquare.com/#article-208443",
-   "https://www.pushsquare.com/#article-208442",
-   "https://www.pushsquare.com/#article-208447",
-   "https://www.pushsquare.com/#article-208452",
-   "https://www.pushsquare.com/#article-208457",
-   "https://www.pushsquare.com/#article-208465",
-   "https://www.pushsquare.com/#article-208467",
-   "https://www.pushsquare.com/#article-208466",
-   "https://www.pushsquare.com/#article-208473",
-   "https://www.pushsquare.com/#article-208483",
-   "https://www.pushsquare.com/#article-208481",
-   "https://www.pushsquare.com/#article-208486",
    "https://www.pushsquare.com/#article-207812",
    "https://www.pushsquare.com/#article-208496",
    "https://www.pushsquare.com/#article-208471",
@@ -712,17 +695,27 @@
    "https://www.pushsquare.com/#article-209758",
    "https://www.pushsquare.com/#article-209757",
    "https://www.pushsquare.com/#article-209761",
-   "https://www.pushsquare.com/#article-209772"
+   "https://www.pushsquare.com/#article-209772",
+   "https://www.pushsquare.com/#article-209828",
+   "https://www.pushsquare.com/#article-209827",
+   "https://www.pushsquare.com/#article-209824",
+   "https://www.pushsquare.com/#article-209811",
+   "https://www.pushsquare.com/#article-209820",
+   "https://www.pushsquare.com/#article-209794",
+   "https://www.pushsquare.com/#article-209819",
+   "https://www.pushsquare.com/#article-209812",
+   "https://www.pushsquare.com/#article-209796",
+   "https://www.pushsquare.com/#article-209800",
+   "https://www.pushsquare.com/#article-209801",
+   "https://www.pushsquare.com/#article-209785",
+   "https://www.pushsquare.com/#article-209797",
+   "https://www.pushsquare.com/#article-209787",
+   "https://www.pushsquare.com/#article-209139",
+   "https://www.pushsquare.com/#article-209789",
+   "https://www.pushsquare.com/#article-209770",
+   "https://www.pushsquare.com/#article-209767"
   ],
   "pslifestyle": [
-   "https://www.playstationlifestyle.net/?p=937707",
-   "https://www.playstationlifestyle.net/?p=937706",
-   "https://www.playstationlifestyle.net/?p=937733",
-   "https://www.playstationlifestyle.net/?p=937727",
-   "https://www.playstationlifestyle.net/?p=937753",
-   "https://www.playstationlifestyle.net/?p=937757",
-   "https://www.playstationlifestyle.net/?p=937763",
-   "https://www.playstationlifestyle.net/?p=937768",
    "https://www.playstationlifestyle.net/?p=937775",
    "https://www.playstationlifestyle.net/?p=937780",
    "https://www.playstationlifestyle.net/?p=937787",
@@ -1014,7 +1007,15 @@
    "https://www.playstationlifestyle.net/?p=940074",
    "https://www.playstationlifestyle.net/?p=940061",
    "https://www.playstationlifestyle.net/?p=940086",
-   "https://www.playstationlifestyle.net/?p=940180"
+   "https://www.playstationlifestyle.net/?p=940180",
+   "https://www.playstationlifestyle.net/?p=940188",
+   "https://www.playstationlifestyle.net/?p=940111",
+   "https://www.playstationlifestyle.net/?p=940015",
+   "https://www.playstationlifestyle.net/?p=940168",
+   "https://www.playstationlifestyle.net/?p=940028",
+   "https://www.playstationlifestyle.net/?p=940161",
+   "https://www.playstationlifestyle.net/?p=940154",
+   "https://www.playstationlifestyle.net/?p=940149"
   ],
   "billbil": [
    "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3mxjn2i36ss2y",
@@ -1062,7 +1063,6 @@
  },
  "deals_ds": {
   "en-US": [
-   5496,
    5498,
    5498,
    5497,
@@ -1073,10 +1073,10 @@
    5502,
    5502,
    5502,
+   10000,
    10000
   ],
   "en-SG": [
-   3215,
    3214,
    3214,
    3214,
@@ -1087,7 +1087,8 @@
    3215,
    6286,
    6286,
-   6286
+   6286,
+   3238
   ]
  },
  "extra_ds": {
@@ -1112,6 +1113,683 @@
   "Secret Neighbor",
   "Tomb Raider IV-VI Remastered PS4 & PS5"
  ],
- "cho_gui": [],
- "lan_goi_viet": "2026-11-30T19:21:22+07:00"
+ "cho_gui": [
+  {
+   "tin": {
+    "nguon": "PlayStation Blog",
+    "tieu_de": "Where Winds Meet’s Jiangnan expansion launches Dec 25",
+    "url": "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/",
+    "ngay": "2026-11-30T22:00:58+07:00",
+    "the_loai": [
+     "PS5",
+     "Everstone Studio",
+     "Netease Games",
+     "Where Winds Meet"
+    ],
+    "hot": true,
+    "ly_do_hot": "có từ khoá 'launches'",
+    "da_viet": false,
+    "da_gui_viet": "2026-12-01T09:51:11+07:00"
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Gematsu",
+    "tieu_de": "Something is Wrong with the Library launches December 8",
+    "url": "https://www.gematsu.com/2026/11/something-is-wrong-with-the-library-launches-december-8",
+    "ngay": "2026-12-01T05:45:10+07:00",
+    "the_loai": [
+     "PC",
+     "Clips",
+     "Frosty Pop",
+     "Release Dates",
+     "Something is Wrong with the Library",
+     "Strange Scaffold",
+     "Trailers"
+    ],
+    "hot": true,
+    "ly_do_hot": "có từ khoá 'launches'",
+    "da_viet": false,
+    "tom_tat": "Something is Wrong with the Library, a haunted book sorting simulator, will launch for PC …",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Gematsu",
+    "tieu_de": "Attack on Titan 3 demo launches December 1 [Update: Story trailer]",
+    "url": "https://www.gematsu.com/2026/11/attack-on-titan-3-demo-launches-december-1",
+    "ngay": "2026-11-30T23:35:26+07:00",
+    "the_loai": [
+     "PC",
+     "PS5",
+     "Switch 2",
+     "Xbox Series",
+     "Attack on Titan 3",
+     "Clips",
+     "Demos",
+     "Koei Tecmo",
+     "Omega Force",
+     "RPG",
+     "Trailers"
+    ],
+    "hot": true,
+    "ly_do_hot": "có từ khoá 'launches'",
+    "da_viet": false,
+    "tom_tat": "A demo for publisher Koei Tecmo and developer Omega Force’s Attack on Titan 3 will …",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Gematsu",
+    "tieu_de": "Little Re-collector launches December 24 for PC, later for Switch",
+    "url": "https://www.gematsu.com/2026/11/little-re-collector-launches-december-24-for-pc-later-for-switch",
+    "ngay": "2026-11-30T16:15:28+07:00",
+    "the_loai": [
+     "PC",
+     "Switch",
+     "Clips",
+     "Little Re-collector",
+     "Release Dates",
+     "Trailers",
+     "unico"
+    ],
+    "hot": true,
+    "ly_do_hot": "có từ khoá 'launches'",
+    "da_viet": false,
+    "tom_tat": "Side-scrolling treasure hunting action game Little Re-collector will launch for PC via Steam on December 24 …",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Push Square",
+    "tieu_de": "GTA 6 Drains PS5 Controller's Battery Faster Than Other Games",
+    "url": "https://www.pushsquare.com/news/2026/12/gta-6-drains-ps5-controllers-battery-faster-than-other-games",
+    "ngay": "2026-12-01T09:00:00+07:00",
+    "the_loai": [],
+    "hot": true,
+    "ly_do_hot": "có từ khoá 'GTA'",
+    "da_viet": false,
+    "tom_tat": "That'll be all the immersion. It shouldn’t be a huge surprise you find yourself charging your DualSense more while playing GTA 6 . The game really puts Sony’s controller through its paces, using every single feature of the pad if you have them enabled. Read the full article on pushsquare.com",
+    "goi_y_ps": true,
+    "da_gui_viet": "2026-12-01T09:51:11+07:00"
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Push Square",
+    "tieu_de": "Carly Rae Jepsen Buys a PS5 After GTA 6 Needle Drop Puts the Popstar Back in the Charts",
+    "url": "https://www.pushsquare.com/news/2026/12/carly-rae-jepsen-buys-a-ps5-after-gta-6-needle-drop-puts-the-popstar-back-in-the-charts",
+    "ngay": "2026-12-01T08:00:00+07:00",
+    "the_loai": [],
+    "hot": true,
+    "ly_do_hot": "có từ khoá 'GTA'",
+    "da_viet": false,
+    "tom_tat": "\"I hear there are some good tunes\". Carly Rae Jepsen’s underrated ‘ Run Away with Me ’ is back in the charts over a decade after it first released, and it’s all thanks to GTA 6 . Now the ‘ Call Me Maybe ’ singer has bought a PS5 to see what all the fuss is about. Read the full article on pushsquare.com",
+    "goi_y_ps": true,
+    "da_gui_viet": "2026-12-01T09:51:11+07:00"
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Push Square",
+    "tieu_de": "Feature: 30+ PS5 Games to Buy in PS Store's End of Year Discounts Sale",
+    "url": "https://www.pushsquare.com/features/30plus-ps5-games-to-buy-in-ps-stores-end-of-year-discounts-sale",
+    "ngay": "2026-12-01T01:00:00+07:00",
+    "the_loai": [],
+    "hot": true,
+    "ly_do_hot": "có từ khoá 'sale'",
+    "da_viet": false,
+    "tom_tat": "PS5 and PS4 games going cheap we recommend. The PS Store's latest sale is End of Year Discounts, and it's live now through to 21st December. As per usual on Sony's digital store, there are literally thousands of PS5 and PS4 games going cheap. Obviously, nobody has the time to scroll through all those deals, which is where this guide hopefully comes in handy. Read the full article on pushsquare.com",
+    "goi_y_ps": false,
+    "da_gui_viet": "2026-12-01T09:51:11+07:00"
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Push Square",
+    "tieu_de": "GTA 6 DLC and Content Updates Could Happen, as Rockstar Is Set Up for 'Sideways Expansion'",
+    "url": "https://www.pushsquare.com/news/2026/11/gta-6-dlc-and-content-updates-could-happen-as-rockstar-is-set-up-for-sideways-expansion",
+    "ngay": "2026-12-01T00:30:00+07:00",
+    "the_loai": [],
+    "hot": true,
+    "ly_do_hot": "có từ khoá 'GTA'",
+    "da_viet": false,
+    "tom_tat": "Bang for your buck. It's currently unclear whether GTA 6 will be supported with new content, through updates and potentially even DLC, going forward. Although there are no concrete details right now, we know that an online component is in the pipeline — but what about the existing single player campaign? Could it being expanded upon in the future? Read the full article on pushsquare.com",
+    "goi_y_ps": true,
+    "da_gui_viet": "2026-12-01T09:51:11+07:00"
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Push Square",
+    "tieu_de": "Final Fantasy 7 Rebirth Price Plummets on PS5 as Square Enix Tries to Hook Players Before Revelation",
+    "url": "https://www.pushsquare.com/news/2026/11/final-fantasy-7-rebirth-price-plummets-on-ps5-as-square-enix-tries-to-hook-players-before-revelation",
+    "ngay": "2026-11-30T23:00:00+07:00",
+    "the_loai": [],
+    "hot": true,
+    "ly_do_hot": "có từ khoá 'price'",
+    "da_viet": false,
+    "tom_tat": "Its lowest ever. Square Enix really wants to get more players on board before Final Fantasy Revelation releases in April 2027. Selling people on an entire trilogy of RPGs isn't easy, but super low price points can certainly help — and so the publisher's absolutely slashed Final Fantasy 7 Rebirth on PS5. Read the full article on pushsquare.com",
+    "goi_y_ps": true
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "PlayStation LifeStyle",
+    "tieu_de": "PS5 Pro-Enhanced Zombie Action Game Is 80% Off on PlayStation Store",
+    "url": "https://www.playstationlifestyle.net/2026/11/30/dying-light-2-stay-human-reloaded-edition-ps5-deal",
+    "ngay": "2026-11-30T22:00:00+07:00",
+    "the_loai": [
+     "News",
+     "PS5 News, Rumors, Trophies, Reviews, and More",
+     "Dying Light 2",
+     "Dying Light 2: Stay Human",
+     "Entertainment and Gaming",
+     "PlayStation Store",
+     "PS5",
+     "PS5 Pro",
+     "PS5 Pro Enhanced",
+     "Video Game News"
+    ],
+    "hot": true,
+    "ly_do_hot": "có từ khoá 'PS5 Pro'",
+    "da_viet": false,
+    "tom_tat": "A PS5 Pro-enhanced zombie action game is heavily discounted on the PlayStation Store right now. Dying Light 2 Stay Human from Techland Publishing for the PS4, PS5, and PS5 Pro Enhanced has been discounted tremendously on the PS Store. As of this writing, Dying Light 2 Stay Human Reloaded Edition is currently being sold at […] The post PS5 Pro-Enhanced Zombie Action Game Is 80% Off on PlayStation Store appeared first on PlayStation LifeStyle .",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "PlayStation LifeStyle",
+    "tieu_de": "PS Store Drops Addictive Free PS5, PS4 Action Game",
+    "url": "https://www.playstationlifestyle.net/2026/11/30/free-ps5-ps4-action-game-idle-breaker-ps-store",
+    "ngay": "2026-11-30T21:30:00+07:00",
+    "the_loai": [
+     "News",
+     "PS4 News, Trophies, Reviews, and More",
+     "PS5 News, Rumors, Trophies, Reviews, and More",
+     "Entertainment and Gaming",
+     "exclude_from_yahoo",
+     "Idle Breaker",
+     "PlayStation Store",
+     "PS Store",
+     "QubicGames",
+     "Video Game News"
+    ],
+    "hot": true,
+    "ly_do_hot": "có từ khoá 'free'",
+    "da_viet": false,
+    "tom_tat": "The PlayStation Store has dropped yet another free PS5 and PS4 game, and this time, it’s an addictive action game. Developer QubicGames is back with another freebie titled Idle Breaker, which offers 22 fun trophies, including a Platinum trophy. Free PS5, PS4 game Idle Breaker has players breaking and smashing things Idle Breaker, as the […] The post PS Store Drops Addictive Free PS5, PS4 Action Game appeared first on PlayStation LifeStyle .",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Gematsu",
+    "tieu_de": "Japanese variety-show-style physics puzzle game Pururun Pose Show announced for PC",
+    "url": "https://www.gematsu.com/2026/11/japanese-variety-show-style-physics-puzzle-game-pururun-pose-show-announced-for-pc",
+    "ngay": "2026-12-01T09:00:50+07:00",
+    "the_loai": [
+     "PC",
+     "Clips",
+     "Game Announce",
+     "Lusory Games",
+     "Pururun Pose Show",
+     "Trailers"
+    ],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "Japanese independent developer Lusory Games has announced Pururun Pose Show, a variety-show-style physics puzzle game …",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Gematsu",
+    "tieu_de": "Phantom Blade Zero “new gameplay content” in development",
+    "url": "https://www.gematsu.com/2026/11/phantom-blade-zero-new-gameplay-content-in-development",
+    "ngay": "2026-12-01T02:21:11+07:00",
+    "the_loai": [
+     "PS5",
+     "Phantom Blade Zero",
+     "RPG",
+     "S-GAME"
+    ],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "“New gameplay content” for Phantom Blade Zero is currently in development, S-GAME announced in a …",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Gematsu",
+    "tieu_de": "Devolver Direct: Volvy’s Game Factory set for December 3",
+    "url": "https://www.gematsu.com/2026/11/devolver-direct-volvys-game-factory-set-for-december-3",
+    "ngay": "2026-11-30T23:11:15+07:00",
+    "the_loai": [
+     "Industry",
+     "Clips",
+     "Devolver Digital",
+     "Devolver Direct 2026",
+     "Trailers"
+    ],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "Devolver Digital will host Devolver Direct: Volvy’s Game Factory on December 3 at 2:00 p.m. …",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Gematsu",
+    "tieu_de": "Jurassic World Evolution 3 DLC ‘Sanctuary Expansion’ announced",
+    "url": "https://www.gematsu.com/2026/11/jurassic-world-evolution-3-dlc-sanctuary-expansion-announced",
+    "ngay": "2026-11-30T21:08:37+07:00",
+    "the_loai": [
+     "PC",
+     "PS5",
+     "Xbox Series",
+     "Clips",
+     "DLC",
+     "Frontier Developments",
+     "Jurassic World Evolution 3",
+     "trialers"
+    ],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "Frontier Developments have announced Jurassic World Evolution 3 downloadable content “Sanctuary Expansion.” It will launch …",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Gematsu",
+    "tieu_de": "WPCA: World Phasebound Control Authority ‘Red Mask Standard Spectrum’ gameplay",
+    "url": "https://www.gematsu.com/2026/11/wpca-world-phasebound-control-authority-red-mask-standard-spectrum-gameplay",
+    "ngay": "2026-11-30T16:30:20+07:00",
+    "the_loai": [
+     "PC",
+     "PS5",
+     "5minlab",
+     "Clips",
+     "Gameplay",
+     "KRAFTON",
+     "WPCA: World Phasebound Control Authority"
+    ],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "Publisher KRAFTON and developer 5minlab have released a seven-minute gameplay video for cooperative supernatural anomaly …",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Push Square",
+    "tieu_de": "Fascinating PS5 Data Reveals Console's Most Played Games",
+    "url": "https://www.pushsquare.com/news/2026/12/fascinating-ps5-data-reveals-consoles-most-played-games",
+    "ngay": "2026-12-01T07:30:00+07:00",
+    "the_loai": [],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "Nothing comes close to GTA 6. A new website has reverse engineered the PS5’s Community Activity widget to give us some fascinating insight into the performance of over 100 games on Sony’s console. While the data isn’t publicly published by the platform holder anymore, it’s still tracked by the widget, which is information this page is intercepting. Read the full article on pushsquare.com",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Push Square",
+    "tieu_de": "Attack on Titan 3 Demo Arrives on PS5, Complete With Character Creation",
+    "url": "https://www.pushsquare.com/news/2026/12/attack-on-titan-3-demo-arrives-on-ps5-complete-with-character-creation",
+    "ngay": "2026-12-01T07:00:00+07:00",
+    "the_loai": [],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "Scout it out. A pretty hefty demo for Attack on Titan 3 has dropped on PS5, letting you try the action title for yourself ahead of its launch on the 10th December. The demo features a slice of the main story campaign, plus full access to character creation. While your story progress won't carry over to the finished release, your custom protagonist can be transferred — which could save you countless hours at launch! Read the full article on pushsquare.com",
+    "goi_y_ps": true
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Push Square",
+    "tieu_de": "Here Are the 28 Games That'll Lose to a Gacha Game in The Game Awards' Player's Voice",
+    "url": "https://www.pushsquare.com/news/2026/11/here-are-the-28-games-thatll-lose-to-a-gacha-game-in-the-game-awards-players-voice",
+    "ngay": "2026-12-01T03:30:00+07:00",
+    "the_loai": [],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "Will it be Genshin Impact or Wuthering Waves this year? Gacha developers like HoYoverse ( Genshin Impact ) and Kuro Games ( Wuthering Waves ) have managed to turn one of the categories at The Game Awards into essentially a marketing beat by incentivising their fan bases to vote for either one in the Player's Voice award. This is the only category at The Game Awards that's 100% determined by the public, and is often a demonstration of why the ceremony's jury that picks the other winners is made up of media outlets. Read the full article on pushsquare.com",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Push Square",
+    "tieu_de": "Feature: 'PS5 and PC Make Up 70% of Our Players': Hotta on Anime Open World NTE's Success",
+    "url": "https://www.pushsquare.com/features/ps5-and-pc-make-up-70percent-of-our-players-hotta-on-anime-open-world-ntes-success",
+    "ngay": "2026-12-01T03:00:00+07:00",
+    "the_loai": [],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "Plus, first info on next year's anniversary update. While the industry understandably obsesses over Rockstar’s achievements with GTA 6 , it’s important to remember that PS5 has received one other urban open world this year. I’ve played hundreds of hours of NTE since it released in April, the anime-inspired open world from Hotta Studio. Read the full article on pushsquare.com",
+    "goi_y_ps": true
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Push Square",
+    "tieu_de": "New Phantom Blade Zero Content on the Way, Just the Start of a Series",
+    "url": "https://www.pushsquare.com/news/2026/11/new-phantom-blade-zero-content-on-the-way-just-the-start-of-a-series",
+    "ngay": "2026-12-01T02:15:00+07:00",
+    "the_loai": [],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "Selling well above S-Game's expectations. Last month's Phantom Blade Zero appears to have done well enough that S-Game can continue producing content for it and take the next step to turn it into a full-blown series. Having announced that sales surpassed four million units in its first few days on the market (with a physical version still on the way), creative director Soulframe Liang has penned a new post to fans on social media. Read the full article on pushsquare.com",
+    "goi_y_ps": true
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Push Square",
+    "tieu_de": "'We're Very Happy with How It's Looking': Bethesda Full Steam Ahead on Elder Scrolls 6",
+    "url": "https://www.pushsquare.com/news/2026/11/were-very-happy-with-how-its-looking-bethesda-full-steam-ahead-on-elder-scrolls-6",
+    "ngay": "2026-12-01T01:30:00+07:00",
+    "the_loai": [],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "Sentinel shaping up nicely. In a post- GTA 6 world, one major game that might approach its level of hype is The Elder Scrolls 6: Sentinel , and it seems Bethesda is making great progress on the long-awaited project. In a new interview with The Washington Post , game director Todd Howard provides an update on its progress with the much-anticipated RPG now that it's in full production. Read the full article on pushsquare.com",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Push Square",
+    "tieu_de": "Korean Soccer Superstar Heung-min Son Joins New PS5 Football Game",
+    "url": "https://www.pushsquare.com/news/2026/11/korean-soccer-superstar-heung-min-son-joins-new-ps5-football-game",
+    "ngay": "2026-12-01T00:00:00+07:00",
+    "the_loai": [],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "Word up, Son. JoyCity’s arcade football game FreeStyle Football 2 will launch on PS5 this week, bringing an alternative flavour of the world’s most popular sport to Sony’s system. But much like the Korean studio’s other sports game 3on3 FreeStyle , the release will continue to expand beyond release. Read the full article on pushsquare.com",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Push Square",
+    "tieu_de": "'It's Night and Day': PS5's QSSR Upgrade Already Getting Serious Praise from No Man's Sky Dev",
+    "url": "https://www.pushsquare.com/news/2026/11/its-night-and-day-ps5s-qssr-upgrade-already-getting-serious-praise-from-no-mans-sky-dev",
+    "ngay": "2026-11-30T23:30:00+07:00",
+    "the_loai": [],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "Yes man's sky. At some point in the near future, ever-expanding sci-fi adventure No Man's Sky is getting QSSR support, allowing the game to look better than ever on base PS5. And according to engine programmer Martin Griffiths, Sony's new tech makes for a \"night and day difference\" in terms of image quality. Read the full article on pushsquare.com",
+    "goi_y_ps": true
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Push Square",
+    "tieu_de": "Anime The Eminence in Shadow Goes Roguelite Next Year in PS5 Debut",
+    "url": "https://www.pushsquare.com/news/2026/11/anime-the-eminence-in-shadow-goes-roguelite-next-year-in-ps5-debut",
+    "ngay": "2026-11-30T22:30:00+07:00",
+    "the_loai": [],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "Phantom echoes. Light novel series turned smash hit anime The Eminence in Shadow will make its PS5 debut next year, when roguelite Phantom Echoes launches on 13th May. The title – developed by Team Caravan and published by NIS America in the west – is described as an action game with multiple characters, where you’ll be able to buff them through each run using “character-exclusive enhancements”. Read the full article on pushsquare.com",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Push Square",
+    "tieu_de": "Review: Dragon Quest Monsters: The Withered World (PS5) - Relentless Grinding Makes This Charming RPG an Acquired Taste",
+    "url": "https://www.pushsquare.com/reviews/ps5/dragon-quest-monsters-the-withered-world",
+    "ngay": "2026-11-30T22:00:00+07:00",
+    "the_loai": [],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "More simmer than Sizz-le. Dragon Quest Monsters: The Withered World is the latest entry in Square Enix's monster-focused spin-off series, and the first to debut on PS5. Competent and cheerful, it can be quite addictive if you love the grind, if somewhat repetitive. The mainline Dragon Quest series is full of charming and memorable beasties, and so a Shin Megami Tensei- style monster-taming RPG works about as well as you can imagine. Read the full article on pushsquare.com",
+    "goi_y_ps": true
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Push Square",
+    "tieu_de": "Cult PS1 Survival Horror Games OverBlood and OverBlood 2 Are Being Remastered on PS5",
+    "url": "https://www.pushsquare.com/news/2026/11/cult-ps1-survival-horror-games-overblood-and-overblood-2-are-being-remastered-on-ps5",
+    "ngay": "2026-11-30T21:30:00+07:00",
+    "the_loai": [],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "OverBlood Collection rated for release. If you're a fan of old school survival horror, I've got potentially great news: OverBlood and OverBlood 2 are being re-released on PS5 as a remastered collection. That's according to a new ESRB rating, as spotted by the eagle-eyed Gematsu . It looks like retro-obsessed publisher Limited Run Games is bringing the series back from the dead. Read the full article on pushsquare.com",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Push Square",
+    "tieu_de": "Guide: When Is The Game Awards 2026?",
+    "url": "https://www.pushsquare.com/guides/when-is-the-game-awards-2026",
+    "ngay": "2026-11-30T21:00:00+07:00",
+    "the_loai": [],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "The dates, times, and details you need to know. The year is coming to a close, which means only one thing in the games industry: Geoff Keighley and The Game Awards are right around the corner. With the live show edging closer and closer, this guide gives you a complete rundown of all the details you need relating to its start times, length, award nominees, and what sort of announcements might be there. Read the full article on pushsquare.com",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "Push Square",
+    "tieu_de": "Fatal Fury's Unprecedented PS5 Support Continues in 2027",
+    "url": "https://www.pushsquare.com/news/2026/11/fatal-furys-unprecedented-ps5-support-continues-in-2027",
+    "ngay": "2026-11-30T20:30:00+07:00",
+    "the_loai": [],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "Tekken 8's Reina arrives next month. Fatal Fury: City of the Wolves was already a fantastic fighter when it launched, but its post-release support has been unprecedented. The speed at which SNK is adding new characters is unrivalled, with Tekken 8’s Reina scheduled to arrive on 17th December, rounding out Season 3. Read the full article on pushsquare.com",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "PlayStation LifeStyle",
+    "tieu_de": "PS5 Remasters of Beloved PS1 Action Games Leaked",
+    "url": "https://www.playstationlifestyle.net/2026/11/30/overblood-collection-ps5-remasters-ps1-games-leak",
+    "ngay": "2026-12-01T01:17:08+07:00",
+    "the_loai": [
+     "News",
+     "Entertainment and Gaming",
+     "OverBlood",
+     "OverBlood Collection",
+     "Video Game News"
+    ],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "Two classic PlayStation games could soon make their way to modern consoles, according to a new report. Developed by Riverhillsoft, the action-adventure games were initially released for the PlayStation 1 in 1996 and 1998. According to Gematsu, OverBlood Collection, published by Limited Run Games, has been rated by the Entertainment Software Rating Board for PlayStation […] The post PS5 Remasters of Beloved PS1 Action Games Leaked appeared first on PlayStation LifeStyle .",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "PlayStation LifeStyle",
+    "tieu_de": "Dark PS5 Roguelite RPG Is Out Today on PlayStation Store",
+    "url": "https://www.playstationlifestyle.net/2026/11/30/grimkeep-ps5-release-playstation-store",
+    "ngay": "2026-11-30T23:00:00+07:00",
+    "the_loai": [
+     "News",
+     "PS5 News, Rumors, Trophies, Reviews, and More",
+     "Entertainment and Gaming",
+     "GrimKeep",
+     "PlayStation 5",
+     "PS5",
+     "Resolution Games",
+     "RPG",
+     "Video Game News"
+    ],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "PS5 players can look forward to a new dark roguelite RPG with a dice-building twist today. Resolution Games has released GrimKeep on the PlayStation Store, available now to all PS5 owners. The turn-based RPG replaces cards of a traditional deckbuilder with a bag of dice and sends players into a cursed city full of monsters. […] The post Dark PS5 Roguelite RPG Is Out Today on PlayStation Store appeared first on PlayStation LifeStyle .",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "PlayStation LifeStyle",
+    "tieu_de": "Legendary PS4, PS5 RPG Is 67% Off on PlayStation Store",
+    "url": "https://www.playstationlifestyle.net/2026/11/30/skyrim-anniversary-edition-ps4-ps5-playstation-store-deal",
+    "ngay": "2026-11-30T21:15:00+07:00",
+    "the_loai": [
+     "News",
+     "PS4 News, Trophies, Reviews, and More",
+     "PS5 News, Rumors, Trophies, Reviews, and More",
+     "Bethesda",
+     "Bethesda Game Studios",
+     "Deal",
+     "Entertainment and Gaming",
+     "PS4",
+     "PS5",
+     "skyrim",
+     "The Elder Scrolls V: Skyrim",
+     "Video Game News"
+    ],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "One of Bethesda's best-selling RPGs has been massively discounted for PS4 and PS5 owners on the PlayStation Store. The post Legendary PS4, PS5 RPG Is 67% Off on PlayStation Store appeared first on PlayStation LifeStyle .",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "PlayStation LifeStyle",
+    "tieu_de": "Long-Awaited Intriguing PS5 RPG Gets New Release Date",
+    "url": "https://www.playstationlifestyle.net/2026/11/30/ps5-rpg-showa-american-story-release-date",
+    "ngay": "2026-11-30T21:00:00+07:00",
+    "the_loai": [
+     "News",
+     "PS5 News, Rumors, Trophies, Reviews, and More",
+     "4Divinity",
+     "Entertainment and Gaming",
+     "exclude_from_yahoo",
+     "Nekcom Games",
+     "Showa American Story",
+     "Video Game News"
+    ],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "A long-awaited PS5 RPG with a fascinating premise has received a new release date after being delayed out of 2026. Developed by Nekcom Games and published by 4Divinity, Showa American Story is a post-apocalyptic action RPG in which Japan has taken over the United States. Announced in 2022, PS5 RPG Showa American Story gets October […] The post Long-Awaited Intriguing PS5 RPG Gets New Release Date appeared first on PlayStation LifeStyle .",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "PlayStation LifeStyle",
+    "tieu_de": "Star-Studded PS4 Action Game Being Permanently Delisted",
+    "url": "https://www.playstationlifestyle.net/2026/11/30/ps4-action-game-trollhunters-delisted-ps-store",
+    "ngay": "2026-11-30T20:30:00+07:00",
+    "the_loai": [
+     "News",
+     "PS4 News, Trophies, Reviews, and More",
+     "Entertainment and Gaming",
+     "exclude_from_yahoo",
+     "Outright Games",
+     "Trollhunters: Defenders of Arcadia",
+     "Video Game News",
+     "Wayforward"
+    ],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "A star-studded 2020 PS4 action game is being permanently delisted from all online storefronts, including the PlayStation Store. Developed by WayForward and published by Outright Games, Trollhunters: Defenders of Arcadia is based on the TV series Trollhunters: Tales of Arcadia. The game’s licensing agreement is coming to an end. PS5, PS4 players have one month […] The post Star-Studded PS4 Action Game Being Permanently Delisted appeared first on PlayStation LifeStyle .",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  },
+  {
+   "tin": {
+    "nguon": "PlayStation LifeStyle",
+    "tieu_de": "Controversial 2026 PS5 Action Game Already 60% Off on PS Store",
+    "url": "https://www.playstationlifestyle.net/2026/11/30/code-violet-ps-store-deal-november-2026",
+    "ngay": "2026-11-30T20:00:00+07:00",
+    "the_loai": [
+     "Deals",
+     "Deals and Picks",
+     "News",
+     "PS5 News, Rumors, Trophies, Reviews, and More",
+     "Code Violet",
+     "Entertainment and Gaming",
+     "exclude_from_yahoo",
+     "PlayStation Store",
+     "PS Store",
+     "Video Game News"
+    ],
+    "hot": false,
+    "ly_do_hot": "",
+    "da_viet": false,
+    "tom_tat": "A 2026 PS5 action game that garnered some controversy for the sexualization of its main character is 60% off in a PS Store deal that ends tomorrow, December 1. Developed by TeamKill Media, PS5 exclusive Code Violet is at its lowest price right now. Code Violet PS Store deal knocks 60% off the PS5 action […] The post Controversial 2026 PS5 Action Game Already 60% Off on PS Store appeared first on PlayStation LifeStyle .",
+    "goi_y_ps": false
+   },
+   "lan": 1
+  }
+ ],
+ "lan_goi_viet": "2026-12-01T09:51:11+07:00"
 }
