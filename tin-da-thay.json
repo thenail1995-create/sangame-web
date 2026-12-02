@@ -97,7 +97,9 @@
    "urn:uuid:ede29ed7-b1c6-498c-88d2-44f7175e1abd",
    "urn:uuid:3fee615e-d263-4554-8f80-a7efdc9a12e1",
    "urn:uuid:dc07a19a-26bc-4ebe-8daa-3ab5212fe6fc",
-   "urn:uuid:c2deb05f-fd81-4656-a7e9-f50ac1ac08cf"
+   "urn:uuid:c2deb05f-fd81-4656-a7e9-f50ac1ac08cf",
+   "urn:uuid:796303b4-c005-473f-834a-bb9e064a4456",
+   "urn:uuid:c7acce34-c9c0-4eee-9a7e-bf57e2d4dc01"
   ],
   "blog-ps-plus": [
    "urn:uuid:5cc47342-747d-43a6-b9e6-118708bc3067",
@@ -117,18 +119,6 @@
    "urn:uuid:82743428-96fa-4f1a-a3c3-0848b781461b"
   ],
   "gematsu": [
-   "https://www.gematsu.com/?p=1086188",
-   "https://www.gematsu.com/?p=1086857",
-   "https://www.gematsu.com/?p=1086791",
-   "https://www.gematsu.com/?p=1086884",
-   "https://www.gematsu.com/?p=1086999",
-   "https://www.gematsu.com/?p=1087027",
-   "https://www.gematsu.com/?p=1087075",
-   "https://www.gematsu.com/?p=1087083",
-   "https://www.gematsu.com/?p=1086998",
-   "https://www.gematsu.com/?p=1087095",
-   "https://www.gematsu.com/?p=1087100",
-   "https://www.gematsu.com/?p=1087104",
    "https://www.gematsu.com/?p=1087121",
    "https://www.gematsu.com/?p=1087148",
    "https://www.gematsu.com/?p=1087023",
@@ -416,20 +406,21 @@
    "https://www.gematsu.com/?p=1088981",
    "https://www.gematsu.com/?p=1089001",
    "https://www.gematsu.com/?p=1088992",
-   "https://www.gematsu.com/?p=1089092"
+   "https://www.gematsu.com/?p=1089092",
+   "https://www.gematsu.com/?p=1089685",
+   "https://www.gematsu.com/?p=1090282",
+   "https://www.gematsu.com/?p=1090278",
+   "https://www.gematsu.com/?p=1090273",
+   "https://www.gematsu.com/?p=1090170",
+   "https://www.gematsu.com/?p=1090235",
+   "https://www.gematsu.com/?p=1090022",
+   "https://www.gematsu.com/?p=1087165",
+   "https://www.gematsu.com/?p=1090243",
+   "https://www.gematsu.com/?p=1090025",
+   "https://www.gematsu.com/?p=1090224",
+   "https://www.gematsu.com/?p=1090176"
   ],
   "pushsquare": [
-   "https://www.pushsquare.com/#article-208538",
-   "https://www.pushsquare.com/#article-208542",
-   "https://www.pushsquare.com/#article-208548",
-   "https://www.pushsquare.com/#article-208536",
-   "https://www.pushsquare.com/#article-208540",
-   "https://www.pushsquare.com/#article-208356",
-   "https://www.pushsquare.com/#article-208535",
-   "https://www.pushsquare.com/#article-208560",
-   "https://www.pushsquare.com/#article-208557",
-   "https://www.pushsquare.com/#article-208570",
-   "https://www.pushsquare.com/#article-208577",
    "https://www.pushsquare.com/#article-208579",
    "https://www.pushsquare.com/#article-208593",
    "https://www.pushsquare.com/#article-208602",
@@ -718,19 +709,20 @@
    "https://www.pushsquare.com/#article-209839",
    "https://www.pushsquare.com/#article-209840",
    "https://www.pushsquare.com/#article-209836",
-   "https://www.pushsquare.com/#article-209788"
+   "https://www.pushsquare.com/#article-209788",
+   "https://www.pushsquare.com/#article-209946",
+   "https://www.pushsquare.com/#article-209943",
+   "https://www.pushsquare.com/#article-209932",
+   "https://www.pushsquare.com/#article-209934",
+   "https://www.pushsquare.com/#article-209918",
+   "https://www.pushsquare.com/#article-209917",
+   "https://www.pushsquare.com/#article-209915",
+   "https://www.pushsquare.com/#article-209913",
+   "https://www.pushsquare.com/#article-209850",
+   "https://www.pushsquare.com/#article-209889",
+   "https://www.pushsquare.com/#article-209867"
   ],
   "pslifestyle": [
-   "https://www.playstationlifestyle.net/?p=937819",
-   "https://www.playstationlifestyle.net/?p=937823",
-   "https://www.playstationlifestyle.net/?p=937826",
-   "https://www.playstationlifestyle.net/?p=937835",
-   "https://www.playstationlifestyle.net/?p=937843",
-   "https://www.playstationlifestyle.net/?p=937849",
-   "https://www.playstationlifestyle.net/?p=937855",
-   "https://www.playstationlifestyle.net/?p=937857",
-   "https://www.playstationlifestyle.net/?p=937866",
-   "https://www.playstationlifestyle.net/?p=937870",
    "https://www.playstationlifestyle.net/?p=937877",
    "https://www.playstationlifestyle.net/?p=937883",
    "https://www.playstationlifestyle.net/?p=937887",
@@ -1020,7 +1012,17 @@
    "https://www.playstationlifestyle.net/?p=940224",
    "https://www.playstationlifestyle.net/?p=940197",
    "https://www.playstationlifestyle.net/?p=940215",
-   "https://www.playstationlifestyle.net/?p=940208"
+   "https://www.playstationlifestyle.net/?p=940208",
+   "https://www.playstationlifestyle.net/?p=940379",
+   "https://www.playstationlifestyle.net/?p=940364",
+   "https://www.playstationlifestyle.net/?p=940356",
+   "https://www.playstationlifestyle.net/?p=939949",
+   "https://www.playstationlifestyle.net/?p=940345",
+   "https://www.playstationlifestyle.net/?p=940340",
+   "https://www.playstationlifestyle.net/?p=940335",
+   "https://www.playstationlifestyle.net/?post_type=review&p=940368",
+   "https://www.playstationlifestyle.net/?p=940270",
+   "https://www.playstationlifestyle.net/?p=940312"
   ],
   "billbil": [
    "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3mxjn2i36ss2y",
@@ -1068,7 +1070,6 @@
  },
  "deals_ds": {
   "en-US": [
-   5498,
    5497,
    5501,
    5501,
@@ -1079,10 +1080,10 @@
    5502,
    10000,
    10000,
-   5247
+   5247,
+   5254
   ],
   "en-SG": [
-   3214,
    3214,
    3215,
    3215,
@@ -1093,7 +1094,8 @@
    6286,
    6286,
    3238,
-   3241
+   3241,
+   3254
   ]
  },
  "extra_ds": {
@@ -1119,5 +1121,5 @@
   "Tomb Raider IV-VI Remastered PS4 & PS5"
  ],
  "cho_gui": [],
- "lan_goi_viet": "2026-12-02T03:16:53+07:00"
+ "lan_goi_viet": "2026-12-02T23:16:08+07:00"
 }
