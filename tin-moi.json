@@ -1,99 +1,5 @@
 [
  {
-  "nguon": "Gematsu",
-  "tieu_de": "Little Re-collector launches December 24 for PC, later for Switch",
-  "url": "https://www.gematsu.com/2026/11/little-re-collector-launches-december-24-for-pc-later-for-switch",
-  "ngay": "2026-11-30T16:15:28+07:00",
-  "the_loai": [
-   "PC",
-   "Switch",
-   "Clips",
-   "Little Re-collector",
-   "Release Dates",
-   "Trailers",
-   "unico"
-  ],
-  "hot": true,
-  "ly_do_hot": "có từ khoá 'launches'",
-  "da_viet": false,
-  "tom_tat": "Side-scrolling treasure hunting action game Little Re-collector will launch for PC via Steam on December 24 …",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Push Square",
-  "tieu_de": "GTA 6 Drains PS5 Controller's Battery Faster Than Other Games",
-  "url": "https://www.pushsquare.com/news/2026/12/gta-6-drains-ps5-controllers-battery-faster-than-other-games",
-  "ngay": "2026-12-01T09:00:00+07:00",
-  "the_loai": [],
-  "hot": true,
-  "ly_do_hot": "có từ khoá 'GTA'",
-  "da_viet": false,
-  "tom_tat": "That'll be all the immersion. It shouldn’t be a huge surprise you find yourself charging your DualSense more while playing GTA 6 . The game really puts Sony’s controller through its paces, using every single feature of the pad if you have them enabled. Read the full article on pushsquare.com",
-  "goi_y_ps": true,
-  "da_gui_viet": "2026-12-01T09:51:11+07:00"
- },
- {
-  "nguon": "Push Square",
-  "tieu_de": "Carly Rae Jepsen Buys a PS5 After GTA 6 Needle Drop Puts the Popstar Back in the Charts",
-  "url": "https://www.pushsquare.com/news/2026/12/carly-rae-jepsen-buys-a-ps5-after-gta-6-needle-drop-puts-the-popstar-back-in-the-charts",
-  "ngay": "2026-12-01T08:00:00+07:00",
-  "the_loai": [],
-  "hot": true,
-  "ly_do_hot": "có từ khoá 'GTA'",
-  "da_viet": false,
-  "tom_tat": "\"I hear there are some good tunes\". Carly Rae Jepsen’s underrated ‘ Run Away with Me ’ is back in the charts over a decade after it first released, and it’s all thanks to GTA 6 . Now the ‘ Call Me Maybe ’ singer has bought a PS5 to see what all the fuss is about. Read the full article on pushsquare.com",
-  "goi_y_ps": true,
-  "da_gui_viet": "2026-12-01T09:51:11+07:00"
- },
- {
-  "nguon": "Push Square",
-  "tieu_de": "Fascinating PS5 Data Reveals Console's Most Played Games",
-  "url": "https://www.pushsquare.com/news/2026/12/fascinating-ps5-data-reveals-consoles-most-played-games",
-  "ngay": "2026-12-01T07:30:00+07:00",
-  "the_loai": [],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "Nothing comes close to GTA 6. A new website has reverse engineered the PS5’s Community Activity widget to give us some fascinating insight into the performance of over 100 games on Sony’s console. While the data isn’t publicly published by the platform holder anymore, it’s still tracked by the widget, which is information this page is intercepting. Read the full article on pushsquare.com",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Push Square",
-  "tieu_de": "Attack on Titan 3 Demo Arrives on PS5, Complete With Character Creation",
-  "url": "https://www.pushsquare.com/news/2026/12/attack-on-titan-3-demo-arrives-on-ps5-complete-with-character-creation",
-  "ngay": "2026-12-01T07:00:00+07:00",
-  "the_loai": [],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "Scout it out. A pretty hefty demo for Attack on Titan 3 has dropped on PS5, letting you try the action title for yourself ahead of its launch on the 10th December. The demo features a slice of the main story campaign, plus full access to character creation. While your story progress won't carry over to the finished release, your custom protagonist can be transferred — which could save you countless hours at launch! Read the full article on pushsquare.com",
-  "goi_y_ps": true
- },
- {
-  "nguon": "Push Square",
-  "tieu_de": "Here Are the 28 Games That'll Lose to a Gacha Game in The Game Awards' Player's Voice",
-  "url": "https://www.pushsquare.com/news/2026/11/here-are-the-28-games-thatll-lose-to-a-gacha-game-in-the-game-awards-players-voice",
-  "ngay": "2026-12-01T03:30:00+07:00",
-  "the_loai": [],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "Will it be Genshin Impact or Wuthering Waves this year? Gacha developers like HoYoverse ( Genshin Impact ) and Kuro Games ( Wuthering Waves ) have managed to turn one of the categories at The Game Awards into essentially a marketing beat by incentivising their fan bases to vote for either one in the Player's Voice award. This is the only category at The Game Awards that's 100% determined by the public, and is often a demonstration of why the ceremony's jury that picks the other winners is made up of media outlets. Read the full article on pushsquare.com",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Push Square",
-  "tieu_de": "Feature: 'PS5 and PC Make Up 70% of Our Players': Hotta on Anime Open World NTE's Success",
-  "url": "https://www.pushsquare.com/features/ps5-and-pc-make-up-70percent-of-our-players-hotta-on-anime-open-world-ntes-success",
-  "ngay": "2026-12-01T03:00:00+07:00",
-  "the_loai": [],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "Plus, first info on next year's anniversary update. While the industry understandably obsesses over Rockstar’s achievements with GTA 6 , it’s important to remember that PS5 has received one other urban open world this year. I’ve played hundreds of hours of NTE since it released in April, the anime-inspired open world from Hotta Studio. Read the full article on pushsquare.com",
-  "goi_y_ps": true
- },
- {
   "nguon": "Push Square",
   "tieu_de": "New Phantom Blade Zero Content on the Way, Just the Start of a Series",
   "url": "https://www.pushsquare.com/news/2026/11/new-phantom-blade-zero-content-on-the-way-just-the-start-of-a-series",
@@ -3289,7 +3195,8 @@
   "ly_do_hot": "có từ khoá 'launches'",
   "da_viet": false,
   "tom_tat": "Sanitarium Enhanced, a modernized and improved version of DreamForge Intertainment’s award-winning 1998 cult horror adventure …",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-05T08:17:19+07:00"
  },
  {
   "nguon": "Gematsu",
@@ -3503,7 +3410,8 @@
   "ly_do_hot": "có từ khoá 'PlayStation Plus'",
   "da_viet": false,
   "tom_tat": "An acclaimed PS5 and PS4 game seems to have been removed from the PlayStation Plus Extra and Premium catalog without notice. Developed by Mimimi Productions, strategy action game Shadow Tactics: Blades of the Shogun‘s PS4 version was added to Extra in 2024, followed by its native PS5 port in October 2025. Strategy Game Shadow Tactics […] The post Acclaimed PS5, PS4 Game Disappears From PlayStation Plus appeared first on PlayStation LifeStyle .",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-05T08:17:19+07:00"
  },
  {
   "nguon": "PlayStation LifeStyle",
@@ -3568,6 +3476,135 @@
   "ly_do_hot": "có từ khoá 'out now'",
   "da_viet": false,
   "tom_tat": "Sony Interactive Entertainment has announced a new officially licensed PS5 accessory that allows you to play GTA 6 on your phone. The Backbone Neo PlayStation Edition is out now, just in time for the holidays! Official PS5 accessory Backbone Neo PlayStation Edition takes on the PS Portal At just $99.99, the Backbone Neo can give […] The post Play GTA 6 on a Phone With Handy New PS5 Accessory, Out Now appeared first on PlayStation LifeStyle .",
+  "goi_y_ps": false
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "Talking Point: What Are You Playing This Weekend? - Issue 661",
+  "url": "https://www.pushsquare.com/news/2026/12/talking-point-what-are-you-playing-this-weekend-issue-661",
+  "ngay": "2026-12-05T08:00:00+07:00",
+  "the_loai": [],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "A legendary issue. How are we feeling about GTA 6 now it's been out a couple of weeks? Still enjoying it? Finished it? Maybe you're playing something new already, like Rayman Legends Retold . It'll be interesting to hear how you're getting on. Aaron Bayne It's another weekend of GTA 6. I'm on Chapter 4 now (around about 73% done with the story according to the in-game tracker). I'm actually having some fun just playing through the content at the moment and trying to get my money up. Read the full article on pushsquare.com",
+  "goi_y_ps": false
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "Jak & Daxter's 25th Anniversary Celebrated with PS5 Theme, Free Avatars, More",
+  "url": "https://www.pushsquare.com/news/2026/12/jak-and-daxters-25th-anniversary-celebrated-with-ps5-theme-free-avatars-more",
+  "ngay": "2026-12-05T07:30:00+07:00",
+  "the_loai": [],
+  "hot": true,
+  "ly_do_hot": "có từ khoá 'free'",
+  "da_viet": false,
+  "tom_tat": "Jak for good? Wow, it’s been 25 years since Jak & Daxter: The Precursor Legacy . Naughty Dog’s classic PS2 platformer may not have had the cultural impact of Crash Bandicoot or the longevity of Ratchet & Clank , but it’s still a great game. I personally think the franchise peaked with its first instalment, as I don’t love its sequels. Read the full article on pushsquare.com",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-05T08:17:19+07:00"
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "Hardware Review: PlayStation Pulse Wireless Headset - Essential PS5 Accessory Punches Above Its Weight",
+  "url": "https://www.pushsquare.com/features/hardware-review-playstation-pulse-wireless-headset-essential-ps5-accessory-punches-above-its-weight",
+  "ngay": "2026-12-05T02:00:00+07:00",
+  "the_loai": [],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "Finger on the Pulse. The new PlayStation Pulse Wireless Headset is a sequel of sorts to the PlayStation Pulse Elite from 2024. It is the cheaper of two models (the other being the Pulse Edge), and promises superior sound quality without the meaty price tag. I’ve been testing these over the last few weeks to nail down whether they are the entry-level headphones you should consider, so let’s get into it. Read the full article on pushsquare.com",
+  "goi_y_ps": false
+ },
+ {
+  "nguon": "PlayStation LifeStyle",
+  "tieu_de": "GTA 6’s Open World Freedom Comes With an Initial Catch for Lucia",
+  "url": "https://www.playstationlifestyle.net/2026/12/04/gta-6-open-world-freedom-lucia-parole-restrictions",
+  "ngay": "2026-12-05T04:36:49+07:00",
+  "the_loai": [
+   "News",
+   "CrossPost",
+   "Entertainment and Gaming",
+   "Grand Theft Auto VI",
+   "GTA 6",
+   "Lucia",
+   "PlayStation 5",
+   "Rockstar Games",
+   "Video Game News"
+  ],
+  "hot": true,
+  "ly_do_hot": "có từ khoá 'GTA'",
+  "da_viet": false,
+  "tom_tat": "GTA 6 offers players an expansive open world to explore, but Lucia’s freedom comes with an early restriction. After being released from prison, she must follow specific parole conditions that limit where she can travel. A gameplay clip shared on X by @jaikrishna_m_ highlights this restriction through a sequence featuring Lucia and Jason. As Jason […] The post GTA 6’s Open World Freedom Comes With an Initial Catch for Lucia appeared first on PlayStation LifeStyle .",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-05T08:17:19+07:00"
+ },
+ {
+  "nguon": "PlayStation LifeStyle",
+  "tieu_de": "PS5 Gets Nostalgic Freebie for Fans of Iconic PS2 Franchise",
+  "url": "https://www.playstationlifestyle.net/2026/12/04/ps5-jak-and-daxter-free-update-wallpaper-psn-avatars",
+  "ngay": "2026-12-05T04:35:09+07:00",
+  "the_loai": [
+   "News",
+   "PS5 News, Rumors, Trophies, Reviews, and More",
+   "Entertainment and Gaming",
+   "Jak and Daxter",
+   "Naughty Dog",
+   "PlayStation 5",
+   "PS2",
+   "PS5",
+   "Video Game News"
+  ],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "Beloved PS2 action-adventure franchise has a special surprise for fans. The post PS5 Gets Nostalgic Freebie for Fans of Iconic PS2 Franchise appeared first on PlayStation LifeStyle .",
+  "goi_y_ps": false
+ },
+ {
+  "nguon": "PlayStation LifeStyle",
+  "tieu_de": "Marvel’s Wolverine Gets Nostalgic X-Men ’97 Upgrade in a Major PS5 Update",
+  "url": "https://www.playstationlifestyle.net/2026/12/04/marvels-wolverine-ps5-december-update-x-men-97-suit-upgrades",
+  "ngay": "2026-12-05T03:29:43+07:00",
+  "the_loai": [
+   "News",
+   "PS5 News, Rumors, Trophies, Reviews, and More",
+   "CrossPost",
+   "Entertainment and Gaming",
+   "Insomniac Games",
+   "Marvel",
+   "Marvel's Wolverine",
+   "PS5",
+   "Video Game News",
+   "X-Men",
+   "X-Men '97"
+  ],
+  "hot": true,
+  "ly_do_hot": "có từ khoá 'Marvel'",
+  "da_viet": false,
+  "tom_tat": "Marvel’s Wolverine expands its take on the iconic Marvel hero with new content. The latest PS5 update also adds a new suit and mode, along with four new trails. The new content draws on the character’s long history across comics and animations. Insomniac Games announced that the December update is available now, introducing a new […] The post Marvel’s Wolverine Gets Nostalgic X-Men ’97 Upgrade in a Major PS5 Update appeared first on PlayStation LifeStyle .",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-05T08:17:19+07:00"
+ },
+ {
+  "nguon": "PlayStation LifeStyle",
+  "tieu_de": "PS5 Getting Gorgeous 2024 Switch Exclusive Adventure Game",
+  "url": "https://www.playstationlifestyle.net/2026/12/04/switch-adventure-game-europa-coming-to-ps5",
+  "ngay": "2026-12-05T03:04:45+07:00",
+  "the_loai": [
+   "News",
+   "PS5 News, Rumors, Trophies, Reviews, and More",
+   "Entertainment and Gaming",
+   "Europa",
+   "Future Friends Games",
+   "Nintendo Switch",
+   "Novadust Entertainment",
+   "PS5",
+   "Video Game News"
+  ],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "PS5 fans will finally get a breathtaking Nintendo Switch exclusive two years after its original debut. The acclaimed adventure title is developed by Novadust Entertainment and published by Future Friends Games. Switch-exclusive Europa has been announced for PlayStation 5 and Xbox Series X|S, Gematsu reported. A newly released trailer teases its lush terraformed paradise that […] The post PS5 Getting Gorgeous 2024 Switch Exclusive Adventure Game appeared first on PlayStation LifeStyle .",
   "goi_y_ps": false
  }
 ]

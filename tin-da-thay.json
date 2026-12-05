@@ -428,9 +428,6 @@
    "https://www.gematsu.com/?p=1090851"
   ],
   "pushsquare": [
-   "https://www.pushsquare.com/#article-208737",
-   "https://www.pushsquare.com/#article-208741",
-   "https://www.pushsquare.com/#article-208746",
    "https://www.pushsquare.com/#article-208752",
    "https://www.pushsquare.com/#article-208572",
    "https://www.pushsquare.com/#article-208735",
@@ -727,13 +724,12 @@
    "https://www.pushsquare.com/#article-210064",
    "https://www.pushsquare.com/#article-210051",
    "https://www.pushsquare.com/#article-210043",
-   "https://www.pushsquare.com/#article-210046"
+   "https://www.pushsquare.com/#article-210046",
+   "https://www.pushsquare.com/#article-210068",
+   "https://www.pushsquare.com/#article-210087",
+   "https://www.pushsquare.com/#article-209948"
   ],
   "pslifestyle": [
-   "https://www.playstationlifestyle.net/?p=938007",
-   "https://www.playstationlifestyle.net/?p=938013",
-   "https://www.playstationlifestyle.net/?p=938018",
-   "https://www.playstationlifestyle.net/?p=938019",
    "https://www.playstationlifestyle.net/?p=938039",
    "https://www.playstationlifestyle.net/?post_type=review&p=938047",
    "https://www.playstationlifestyle.net/?p=938050",
@@ -1029,7 +1025,11 @@
    "https://www.playstationlifestyle.net/?p=940576",
    "https://www.playstationlifestyle.net/?p=940568",
    "https://www.playstationlifestyle.net/?p=940556",
-   "https://www.playstationlifestyle.net/?p=940564"
+   "https://www.playstationlifestyle.net/?p=940564",
+   "https://www.playstationlifestyle.net/?p=940650",
+   "https://www.playstationlifestyle.net/?p=940637",
+   "https://www.playstationlifestyle.net/?p=940638",
+   "https://www.playstationlifestyle.net/?p=940629"
   ],
   "billbil": [
    "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3mxjn2i36ss2y",
@@ -1081,17 +1081,16 @@
    5502,
    5502,
    5502,
-   5502,
    10000,
    10000,
    5247,
    5254,
    4993,
    4993,
+   4993,
    4993
   ],
   "en-SG": [
-   3215,
    3215,
    3215,
    6286,
@@ -1100,6 +1099,7 @@
    3238,
    3241,
    3254,
+   3085,
    3085,
    3085,
    3085
@@ -1127,5 +1127,5 @@
   "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition"
  ],
  "cho_gui": [],
- "lan_goi_viet": "2026-12-05T01:28:20+07:00"
+ "lan_goi_viet": "2026-12-05T08:17:19+07:00"
 }
