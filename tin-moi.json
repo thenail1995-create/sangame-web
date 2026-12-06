@@ -1,20 +1,6 @@
 [
  {
   "nguon": "PlayStation Blog",
-  "tieu_de": "Players’ Choice: Vote for November’s best new game",
-  "url": "https://blog.playstation.com/2026/12/01/players-choice-vote-for-novembers-best-new-game-2/",
-  "ngay": "2026-12-01T23:00:21+07:00",
-  "the_loai": [
-   "PS5",
-   "Players’ Choice"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "da_gui_viet": "2026-12-02T03:16:53+07:00"
- },
- {
-  "nguon": "PlayStation Blog",
   "tieu_de": "RuneScape: Dragonwilds’ Timeless Treasures Collector’s Pack, 1.1 Update launch Dec 8",
   "url": "https://blog.playstation.com/2026/12/01/runescape-dragonwilds-timeless-treasures-collectors-pack-1-1-update-launch-dec-8/",
   "ngay": "2026-12-01T22:30:47+07:00",
@@ -2919,7 +2905,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "Help decide Push Square's GOTY. Our Game of the Year coverage on Push Square begins right here, right now, with one of the most important parts of the whole thing: the community poll. Longtime readers will know that this is where you get to have your say in our official Game of the Year rankings. Your votes really do matter, as they're counted alongside our own. Read the full article on pushsquare.com",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-07T06:00:28+07:00"
  },
  {
   "nguon": "Push Square",
@@ -3203,7 +3190,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "Finger on the Pulse. The new PlayStation Pulse Wireless Headset is a sequel of sorts to the PlayStation Pulse Elite from 2024. It is the cheaper of two models (the other being the Pulse Edge), and promises superior sound quality without the meaty price tag. I’ve been testing these over the last few weeks to nail down whether they are the entry-level headphones you should consider, so let’s get into it. Read the full article on pushsquare.com",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-07T06:00:28+07:00"
  },
  {
   "nguon": "PlayStation LifeStyle",
@@ -3248,7 +3236,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "Beloved PS2 action-adventure franchise has a special surprise for fans. The post PS5 Gets Nostalgic Freebie for Fans of Iconic PS2 Franchise appeared first on PlayStation LifeStyle .",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-07T06:00:28+07:00"
  },
  {
   "nguon": "PlayStation LifeStyle",
@@ -3295,7 +3284,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "PS5 fans will finally get a breathtaking Nintendo Switch exclusive two years after its original debut. The acclaimed adventure title is developed by Novadust Entertainment and published by Future Friends Games. Switch-exclusive Europa has been announced for PlayStation 5 and Xbox Series X|S, Gematsu reported. A newly released trailer teases its lush terraformed paradise that […] The post PS5 Getting Gorgeous 2024 Switch Exclusive Adventure Game appeared first on PlayStation LifeStyle .",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-07T06:00:28+07:00"
  },
  {
   "nguon": "Gematsu",
@@ -3487,7 +3477,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "Professor Layton! Stage Tour! Attack on Titan 3! We're getting closer to Christmas now, but new games are coming as quickly as ever. Next week sees the arrival of some major titles, like Stage Tour and Professor Layton and the New World of Steam , the latter making its PS5 debut. Read the full article on pushsquare.com",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-07T06:00:28+07:00"
  },
  {
   "nguon": "PlayStation LifeStyle",
@@ -3659,5 +3650,27 @@
   "tom_tat": "An acclaimed 2021 PS4 game (playable on PS5) from a popular franchise has accidentally been made free on the PlayStation Store. For some reason, a full downloadable copy of Yacht Club Games’ Shovel Knight Pocket Dungeon is included in a free add-on bundle that was released in November 2026. How to claim a free copy […] The post Acclaimed 2021 PS4 Game Accidentally Made Free on PS Store appeared first on PlayStation LifeStyle .",
   "goi_y_ps": false,
   "da_gui_viet": "2026-12-06T23:50:14+07:00"
+ },
+ {
+  "nguon": "Gematsu",
+  "tieu_de": "This Week’s Japanese Game Releases: Attack on Titan 3, Professor Layton and the New World of Steam, more",
+  "url": "https://www.gematsu.com/2026/12/this-weeks-japanese-game-releases-attack-on-titan-3-professor-layton-and-the-new-world-of-steam-more",
+  "ngay": "2026-12-07T01:23:32+07:00",
+  "the_loai": [
+   "PC",
+   "PS4",
+   "PS5",
+   "Smartphone",
+   "Switch",
+   "Switch 2",
+   "Xbox One",
+   "Xbox Series",
+   "Weekly Japanese Game Releases"
+  ],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "Attack on Titan 3 for PlayStation 5, Xbox Series, Switch 2, and PC, and Professor …",
+  "goi_y_ps": false
  }
 ]
