@@ -1,52 +1,6 @@
 [
  {
   "nguon": "PlayStation Blog",
-  "tieu_de": "RuneScape: Dragonwilds’ Timeless Treasures Collector’s Pack, 1.1 Update launch Dec 8",
-  "url": "https://blog.playstation.com/2026/12/01/runescape-dragonwilds-timeless-treasures-collectors-pack-1-1-update-launch-dec-8/",
-  "ngay": "2026-12-01T22:30:47+07:00",
-  "the_loai": [
-   "PS5",
-   "Jagex",
-   "RuneScape: Dragonwilds",
-   "Virtuos"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "da_gui_viet": "2026-12-02T03:16:53+07:00"
- },
- {
-  "nguon": "PlayStation Blog",
-  "tieu_de": "Action RPG Second Stone announced for PS5",
-  "url": "https://blog.playstation.com/2026/12/01/action-rpg-second-stone-announced-for-ps5/",
-  "ngay": "2026-12-01T22:15:59+07:00",
-  "the_loai": [
-   "PS5",
-   "Second Stone",
-   "Skyward Entertainment"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "da_gui_viet": "2026-12-02T03:16:53+07:00"
- },
- {
-  "nguon": "PlayStation Blog",
-  "tieu_de": "Helldivers 2 announces new Essential Warbond, Helldrivers, out Dec 8",
-  "url": "https://blog.playstation.com/2026/12/01/helldivers-2-announces-new-essential-warbond-helldrivers-out-dec-8/",
-  "ngay": "2026-12-01T21:00:13+07:00",
-  "the_loai": [
-   "PS5",
-   "Arrowhead Game Studios",
-   "Helldivers 2"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "da_gui_viet": "2026-12-02T03:16:53+07:00"
- },
- {
-  "nguon": "PlayStation Blog",
   "tieu_de": "PlayStation Blog Game of the Year Awards 2026: nominees announced, voting polls open",
   "url": "https://blog.playstation.com/2026/12/01/playstation-blog-game-of-the-year-awards-2026-nominees-announced-voting-polls-open/",
   "ngay": "2026-12-01T20:00:04+07:00",
@@ -2956,7 +2910,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "No microtransactions in EA release. Marvel’s Iron Man , the new superhero adventure from EA Motive, will be available physically before Sony’s deadline in January 2028 . Speaking with IGN , representatives for the publisher confirmed its plans to release the game on Blu-ray disc, meaning fans will be able to add it to their collection alongside Insomniac’s Marvel’s Spider-Man games. Read the full article on pushsquare.com",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-07T11:11:09+07:00"
  },
  {
   "nguon": "Push Square",
@@ -2968,7 +2923,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "The Invincible Trio coming soon. In a strong year for games, MOUSE: P.I. for Hire managed to stand out from the crowd, becoming a breakout indie hit back in April. Fans will be pleased to know that DLC is coming very soon. Developer Fumi Games has announced The Invincible Trio , a prequel story chapter that arrives on 10th February, 2027: Read the full article on pushsquare.com",
-  "goi_y_ps": true
+  "goi_y_ps": true,
+  "da_gui_viet": "2026-12-07T11:11:09+07:00"
  },
  {
   "nguon": "Push Square",
@@ -3036,7 +2992,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "Croteam‘s popular puzzle-adventure series is getting a new installment with a confirmed release date. The upcoming first-person puzzle game will arrive on PlayStation 5 and other modern consoles featuring intricate puzzles, ancient ruins, and philosophical questions about consciousness and humanity. The third installment of The Talos Principle is all set to release next year. The […] The post Sequel to Hit PS5 Adventure Game Finally Gets Release Date appeared first on PlayStation LifeStyle .",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-07T11:11:09+07:00"
  },
  {
   "nguon": "PlayStation LifeStyle",
@@ -3062,7 +3019,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "A beloved PS1 FPS action game is returning as a definitive edition for PS5 players. The enhanced version is being developed by Nightdive Studios. Publisher Atari and Nightdive Studios have confirmed an Alien Trilogy: Definitive Edition for PS5, based on the classic 1996 shooter title. It will also arrive on other platforms, including PS4, Xbox […] The post Fan Favorite PS1 Action Game Getting PS5 Definitive Edition appeared first on PlayStation LifeStyle .",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-07T11:11:09+07:00"
  },
  {
   "nguon": "PlayStation LifeStyle",
@@ -3131,7 +3089,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "Following yesterday’s PS5 system software update, Sony stealth-dropped a new animated theme for the console that PS2 fans will love. Available now via the Welcome Hub is a throwback to one of the best PlayStation-exclusive series developed by Naughty Dog in 2001. PS5 Welcome Hub update adds Jak and Daxter animated theme PS5’s Welcome Hub […] The post PS5 Feature Update Quietly Adds Beautiful Nostalgic Theme appeared first on PlayStation LifeStyle .",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-07T11:11:09+07:00"
  },
  {
   "nguon": "PlayStation LifeStyle",
@@ -3671,6 +3630,54 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "Attack on Titan 3 for PlayStation 5, Xbox Series, Switch 2, and PC, and Professor …",
+  "goi_y_ps": false
+ },
+ {
+  "nguon": "Gematsu",
+  "tieu_de": "Grasshopper Manufacture trademarks Remote Control Dandy in Japan",
+  "url": "https://www.gematsu.com/2026/12/grasshopper-manufacture-trademarks-remote-control-dandy-in-japan",
+  "ngay": "2026-12-07T09:58:08+07:00",
+  "the_loai": [
+   "Industry",
+   "Grasshopper Manufacture",
+   "Trademarks"
+  ],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "Grasshopper Manufacture filed a trademark for “Remote Control Dandy” on November 26 in Japan, which …",
+  "goi_y_ps": false
+ },
+ {
+  "nguon": "Gematsu",
+  "tieu_de": "Fire Emblem: Fortune’s Weave DLC ‘Expansion Pass Wave 2: Godly Aid’ launches December 16",
+  "url": "https://www.gematsu.com/2026/12/fire-emblem-fortunes-weave-dlc-expansion-pass-wave-2-godly-aid-launches-december-16",
+  "ngay": "2026-12-07T07:57:58+07:00",
+  "the_loai": [
+   "Switch 2",
+   "DLC",
+   "Fire Emblem: Fortune's Weave",
+   "Intelligent Systems",
+   "Nintendo",
+   "Release Dates",
+   "RPG"
+  ],
+  "hot": true,
+  "ly_do_hot": "có từ khoá 'launches'",
+  "da_viet": false,
+  "tom_tat": "Fire Emblem: Fortune’s Weave downloadable content “Expansion Pass Wave 2: Godly Aid” will launch on …",
+  "goi_y_ps": false
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "Geoff Keighley Focuses on 'Family and Love' with His Annual The Game Awards Hype Trailer",
+  "url": "https://www.pushsquare.com/news/2026/12/geoff-keighley-focuses-on-family-and-love-with-his-annual-the-game-awards-hype-trailer",
+  "ngay": "2026-12-07T07:30:00+07:00",
+  "the_loai": [],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "Are you not entertained? Geoff Keighley may be one of the busiest men in gaming this week, but he always takes the time to cut his own hype trailer for The Game Awards . Broadcasting live later this week, on 10th December , the event is now the single biggest show in the gaming calendar. It’ll be watched, in part, by many, many millions of gamers around the world. Read the full article on pushsquare.com",
   "goi_y_ps": false
  }
 ]
