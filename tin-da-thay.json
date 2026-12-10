@@ -113,7 +113,10 @@
    "urn:uuid:c8aec8aa-8aa9-48d1-8f82-4a0428afe5ef",
    "urn:uuid:3bbf9581-0cc9-4d64-9728-442925d71fa8",
    "urn:uuid:2b5ef820-898a-4776-b2dc-0ac82e8e6c67",
-   "urn:uuid:8393eb48-9fc0-4aba-acb3-4aa5c5b8618a"
+   "urn:uuid:8393eb48-9fc0-4aba-acb3-4aa5c5b8618a",
+   "urn:uuid:65188ce8-a28a-42df-b2e4-dc70bf836082",
+   "urn:uuid:7a1d632d-3860-4893-a7fb-09036dab8d7d",
+   "urn:uuid:5f930b24-4e41-44da-a6d7-ff646427c506"
   ],
   "blog-ps-plus": [
    "urn:uuid:5cc47342-747d-43a6-b9e6-118708bc3067",
@@ -130,29 +133,10 @@
    "urn:uuid:2f58916e-4c78-480d-ac93-164a38392b59",
    "urn:uuid:78aa95ff-ff5e-44c7-8a13-ee887620db3c",
    "urn:uuid:bab3bf9f-98ce-4569-98bd-64016a284a86",
-   "urn:uuid:82743428-96fa-4f1a-a3c3-0848b781461b"
+   "urn:uuid:82743428-96fa-4f1a-a3c3-0848b781461b",
+   "urn:uuid:7a1d632d-3860-4893-a7fb-09036dab8d7d"
   ],
   "gematsu": [
-   "https://www.gematsu.com/?p=1088123",
-   "https://www.gematsu.com/?p=1088127",
-   "https://www.gematsu.com/?p=1087170",
-   "https://www.gematsu.com/?p=1088132",
-   "https://www.gematsu.com/?p=1087968",
-   "https://www.gematsu.com/?p=1088118",
-   "https://www.gematsu.com/?p=1088142",
-   "https://www.gematsu.com/?p=1088146",
-   "https://www.gematsu.com/?p=1088151",
-   "https://www.gematsu.com/?p=1088160",
-   "https://www.gematsu.com/?p=1088156",
-   "https://www.gematsu.com/?p=1087483",
-   "https://www.gematsu.com/?p=1087562",
-   "https://www.gematsu.com/?p=1088173",
-   "https://www.gematsu.com/?p=1088177",
-   "https://www.gematsu.com/?p=1031513",
-   "https://www.gematsu.com/?p=1088185",
-   "https://www.gematsu.com/?p=1088191",
-   "https://www.gematsu.com/?p=1088014",
-   "https://www.gematsu.com/?p=1088196",
    "https://www.gematsu.com/?p=1088201",
    "https://www.gematsu.com/?p=1088206",
    "https://www.gematsu.com/?p=1088213",
@@ -432,20 +416,29 @@
    "https://www.gematsu.com/?p=1091583",
    "https://www.gematsu.com/?p=1089865",
    "https://www.gematsu.com/?p=1091675",
-   "https://www.gematsu.com/?p=1091671"
+   "https://www.gematsu.com/?p=1091671",
+   "https://www.gematsu.com/?p=1091954",
+   "https://www.gematsu.com/?p=1091921",
+   "https://www.gematsu.com/?p=1091929",
+   "https://www.gematsu.com/?p=1091912",
+   "https://www.gematsu.com/?p=1091894",
+   "https://www.gematsu.com/?p=1091880",
+   "https://www.gematsu.com/?p=1091858",
+   "https://www.gematsu.com/?p=1091886",
+   "https://www.gematsu.com/?p=1091882",
+   "https://www.gematsu.com/?p=1091493",
+   "https://www.gematsu.com/?p=1091840",
+   "https://www.gematsu.com/?p=1091700",
+   "https://www.gematsu.com/?p=1091698",
+   "https://www.gematsu.com/?p=1091829",
+   "https://www.gematsu.com/?p=1091702",
+   "https://www.gematsu.com/?p=1091693",
+   "https://www.gematsu.com/?p=1091814",
+   "https://www.gematsu.com/?p=1091813",
+   "https://www.gematsu.com/?p=1091514",
+   "https://www.gematsu.com/?p=1091705"
   ],
   "pushsquare": [
-   "https://www.pushsquare.com/#article-208947",
-   "https://www.pushsquare.com/#article-208685",
-   "https://www.pushsquare.com/#article-208958",
-   "https://www.pushsquare.com/#article-208827",
-   "https://www.pushsquare.com/#article-208965",
-   "https://www.pushsquare.com/#article-208925",
-   "https://www.pushsquare.com/#article-208973",
-   "https://www.pushsquare.com/#article-208562",
-   "https://www.pushsquare.com/#article-208977",
-   "https://www.pushsquare.com/#article-208980",
-   "https://www.pushsquare.com/#article-208985",
    "https://www.pushsquare.com/#article-208999",
    "https://www.pushsquare.com/#article-209004",
    "https://www.pushsquare.com/#article-209000",
@@ -734,18 +727,20 @@
    "https://www.pushsquare.com/#article-210221",
    "https://www.pushsquare.com/#article-210285",
    "https://www.pushsquare.com/#article-210275",
-   "https://www.pushsquare.com/#article-210274"
+   "https://www.pushsquare.com/#article-210274",
+   "https://www.pushsquare.com/#article-210335",
+   "https://www.pushsquare.com/#article-210331",
+   "https://www.pushsquare.com/#article-210330",
+   "https://www.pushsquare.com/#article-210310",
+   "https://www.pushsquare.com/#article-210317",
+   "https://www.pushsquare.com/#article-210055",
+   "https://www.pushsquare.com/#article-210295",
+   "https://www.pushsquare.com/#article-210314",
+   "https://www.pushsquare.com/#article-210276",
+   "https://www.pushsquare.com/#article-210306",
+   "https://www.pushsquare.com/#article-210298"
   ],
   "pslifestyle": [
-   "https://www.playstationlifestyle.net/?p=938238",
-   "https://www.playstationlifestyle.net/?p=938243",
-   "https://www.playstationlifestyle.net/?p=938247",
-   "https://www.playstationlifestyle.net/?p=938252",
-   "https://www.playstationlifestyle.net/?p=938250",
-   "https://www.playstationlifestyle.net/?p=938255",
-   "https://www.playstationlifestyle.net/?p=938256",
-   "https://www.playstationlifestyle.net/?p=938264",
-   "https://www.playstationlifestyle.net/?p=938287",
    "https://www.playstationlifestyle.net/?p=938260",
    "https://www.playstationlifestyle.net/?p=938295",
    "https://www.playstationlifestyle.net/?p=938296",
@@ -1036,7 +1031,16 @@
    "https://www.playstationlifestyle.net/?p=940810",
    "https://www.playstationlifestyle.net/?p=940938",
    "https://www.playstationlifestyle.net/?p=940930",
-   "https://www.playstationlifestyle.net/?p=940925"
+   "https://www.playstationlifestyle.net/?p=940925",
+   "https://www.playstationlifestyle.net/?p=941029",
+   "https://www.playstationlifestyle.net/?p=941016",
+   "https://www.playstationlifestyle.net/?p=941001",
+   "https://www.playstationlifestyle.net/?p=941000",
+   "https://www.playstationlifestyle.net/?p=940970",
+   "https://www.playstationlifestyle.net/?p=940972",
+   "https://www.playstationlifestyle.net/?p=940935",
+   "https://www.playstationlifestyle.net/?p=940950",
+   "https://www.playstationlifestyle.net/?p=940952"
   ],
   "billbil": [
    "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3mxjn2i36ss2y",
@@ -1081,7 +1085,8 @@
    "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3n32tvb5gwc2t",
    "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3n37w2iwwo22y",
    "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3n3ysijyd322v",
-   "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3n4a7e3pgfs23"
+   "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3n4a7e3pgfs23",
+   "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3n4aiy454tc2d"
   ]
  },
  "deals_ds": {
@@ -1092,9 +1097,9 @@
    4993,
    4993,
    4993,
-   4993,
    4988,
    4988,
+   4989,
    4989,
    4989,
    4989
@@ -1103,7 +1108,6 @@
    3085,
    3085,
    3085,
-   3085,
    3080,
    3080,
    3080,
@@ -1111,7 +1115,8 @@
    3081,
    3081,
    3081,
-   3081
+   3081,
+   3084
   ]
  },
  "extra_ds": {
@@ -1136,5 +1141,5 @@
   "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition"
  ],
  "cho_gui": [],
- "lan_goi_viet": "2026-12-09T20:46:47+07:00"
+ "lan_goi_viet": "2026-12-10T11:43:32+07:00"
 }
