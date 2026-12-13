@@ -1,88 +1,5 @@
 [
  {
-  "nguon": "Gematsu",
-  "tieu_de": "Ghost of Tsushima: Legends anime ‘First Look’ trailer",
-  "url": "https://www.gematsu.com/2026/12/ghost-of-tsushima-legends-anime-first-look-trailer",
-  "ngay": "2026-12-09T00:13:55+07:00",
-  "the_loai": [
-   "Anime",
-   "Aniplex",
-   "Clips",
-   "Crunchyroll",
-   "Ghost of Tsushima: Legends (anime)",
-   "PlayStation Productions",
-   "Trailers"
-  ],
-  "hot": true,
-  "ly_do_hot": "có từ khoá 'Ghost of'",
-  "da_viet": false,
-  "tom_tat": "Aniplex and Crunchyroll have released the first look trailer for the Ghost of Tsushima: Legends, …",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Gematsu",
-  "tieu_de": "The Hong Kong Massacre DLC ‘The Reaper’ announced",
-  "url": "https://www.gematsu.com/2026/12/the-hong-kong-massacre-dlc-the-reaper-announced",
-  "ngay": "2026-12-08T23:52:56+07:00",
-  "the_loai": [
-   "PC",
-   "PS4",
-   "Switch",
-   "Xbox One",
-   "Xbox Series",
-   "Clips",
-   "DLC",
-   "The Hong Kong Massacre",
-   "Trailers",
-   "Untold Tales",
-   "VRESKI"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "Publisher Untold Tales and developer VRESKI have announced The Hong Kong Massacre downloadable content “The …",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Gematsu",
-  "tieu_de": "Cairn coming to Xbox Series in spring 2027",
-  "url": "https://www.gematsu.com/2026/12/cairn-coming-to-xbox-series-in-spring-2027",
-  "ngay": "2026-12-08T23:27:48+07:00",
-  "the_loai": [
-   "Xbox Series",
-   "Cairn",
-   "Clips",
-   "Release Dates",
-   "The Game Bakers",
-   "Trailers"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "The Game Bakers will release survival climbing adventure game Cairn for Xbox Series and PC …",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Gematsu",
-  "tieu_de": "The Precinct coming to Switch 2 on December 17",
-  "url": "https://www.gematsu.com/2026/12/the-precinct-coming-to-switch-2-on-december-17",
-  "ngay": "2026-12-08T23:02:45+07:00",
-  "the_loai": [
-   "Switch 2",
-   "Clips",
-   "Fallen Tree Games",
-   "Kwalee",
-   "Release Dates",
-   "The Precinct",
-   "Trailers"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "Publisher Kwalee and developer Fallen Tree Games will release neon-noir action sandbox police game The …",
-  "goi_y_ps": false
- },
- {
   "nguon": "Push Square",
   "tieu_de": "GTA 6 Missions App Lets You Make Quests for Your Real-Life Partner",
   "url": "https://www.pushsquare.com/news/2026/12/gta-6-missions-app-lets-you-make-quests-for-your-real-life-partner",
@@ -2958,7 +2875,8 @@
   "ly_do_hot": "có từ khoá 'launches'",
   "da_viet": false,
   "tom_tat": "Kuro Games will release the version 4.0 update for free-to-play open-world action RPG Wuthering Waves, …",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-13T14:55:59+07:00"
  },
  {
   "nguon": "Gematsu",
@@ -3260,7 +3178,8 @@
   "ly_do_hot": "có từ khoá 'launches'",
   "da_viet": false,
   "tom_tat": "New trailer from The Game Awards. Elementa’s uber-promising detective RPG Silver Palace can be pre-loaded in full on PS5 now, ahead of its release on 14th December. The game weighs in at just under 65.8GB on Sony’s console, so you’ll need to set aside some space for it. Like many of these games, I imagine it will also continue to bloat as more content is added over time. Read the full article on pushsquare.com",
-  "goi_y_ps": true
+  "goi_y_ps": true,
+  "da_gui_viet": "2026-12-13T14:55:59+07:00"
  },
  {
   "nguon": "Push Square",
@@ -3284,7 +3203,8 @@
   "ly_do_hot": "có từ khoá 'God of War'",
   "da_viet": false,
   "tom_tat": "Faye to go. Santa Monica Studio pulled back the curtain a little more on God of War Laufey at The Game Awards , revealing more about heroine Faye’s abilities and the foes she will face in the Everywhen, the afterlife of the gods. I was immediately struck by the work of the first-party dev’s art team, which is more fantastical and creative than even Kratos’ adventures. Read the full article on pushsquare.com",
-  "goi_y_ps": true
+  "goi_y_ps": true,
+  "da_gui_viet": "2026-12-13T14:55:59+07:00"
  },
  {
   "nguon": "Push Square",
@@ -3682,5 +3602,66 @@
   "tom_tat": "Silver Palace! Sunsoft Is Back! Yooka-Laylee! This may be the last week of major PS5 releases on the PS Store , but there’s quite a lot of stuff to look forward to. I think undeniably the highlight is new detective RPG Silver Palace , which is launching free-to-play from 14th December. Read the full article on pushsquare.com",
   "goi_y_ps": false,
   "da_gui_viet": "2026-12-13T01:58:01+07:00"
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "PS5's NTE Adds Spider-Man Traversal Before Ananta, Teases 'Biggest Expansion Since Launch'",
+  "url": "https://www.pushsquare.com/news/2026/12/ps5s-nte-adds-spider-man-traversal-before-ananta-teases-biggest-expansion-since-launch",
+  "ngay": "2026-12-13T08:30:00+07:00",
+  "the_loai": [],
+  "hot": true,
+  "ly_do_hot": "có từ khoá 'Spider-Man'",
+  "da_viet": false,
+  "tom_tat": "Four new locations coming in v2.0 next year. This is where the rubber meets the road for Hotta Studio’s NTE . It obviously had a headstart on both GTA 6 and Ananta , but with the former out now and the latter coming early next year, it’s really going to have to work hard to retain players. Read the full article on pushsquare.com",
+  "goi_y_ps": true,
+  "da_gui_viet": "2026-12-13T14:55:59+07:00"
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "Halo PS5 Gets One Last Hurrah with Massive Free Firefight Update",
+  "url": "https://www.pushsquare.com/news/2026/12/halo-ps5-gets-one-last-hurrah-with-massive-free-firefight-update",
+  "ngay": "2026-12-13T07:45:00+07:00",
+  "the_loai": [],
+  "hot": true,
+  "ly_do_hot": "có từ khoá 'free'",
+  "da_viet": false,
+  "tom_tat": "This is bigger than expected. In hindsight, it doesn’t really feel like Halo: Campaign Evolved had the impact we all expected it to have on the PS5. The remake was good , but it sold tamely, and the franchise has now been handed to a new studio under the Activision umbrella . Read the full article on pushsquare.com",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-13T14:55:59+07:00"
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "Sony Pictures Animation Creates Original Short for Fortnite Winterfest",
+  "url": "https://www.pushsquare.com/news/2026/12/sony-pictures-animation-creates-original-short-for-fortnite-winterfest",
+  "ngay": "2026-12-13T02:00:00+07:00",
+  "the_loai": [],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "Event gets underway on 17th December. Sony Pictures Animation – the award-winning studio behind KPop Demon Hunters and the Spider-Verse trilogy – has created a new original short to promote Fortnite’s annual Winterfest event. This year’s edition will once again get underway from 17th December, and will come with a variety of in-game gifts fans can unwrap everyday. Read the full article on pushsquare.com",
+  "goi_y_ps": false
+ },
+ {
+  "nguon": "PlayStation LifeStyle",
+  "tieu_de": "Acclaimed PS4, PS5 Shooter Is 75% Off on PlayStation Store",
+  "url": "https://www.playstationlifestyle.net/2026/12/12/risk-of-rain-2-ps4-ps5-deal",
+  "ngay": "2026-12-13T09:00:00+07:00",
+  "the_loai": [
+   "News",
+   "PS4 News, Trophies, Reviews, and More",
+   "PS5 News, Rumors, Trophies, Reviews, and More",
+   "Entertainment and Gaming",
+   "PlayStation",
+   "PlayStation Store",
+   "PS4",
+   "PS5",
+   "Risk of Rain 2",
+   "Video Game News"
+  ],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "An acclaimed PlayStation shooter game is now available on the PlayStation Store. The post Acclaimed PS4, PS5 Shooter Is 75% Off on PlayStation Store appeared first on PlayStation LifeStyle .",
+  "goi_y_ps": false
  }
 ]

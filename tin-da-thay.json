@@ -445,9 +445,6 @@
    "https://www.gematsu.com/?p=1093273"
   ],
   "pushsquare": [
-   "https://www.pushsquare.com/#article-209201",
-   "https://www.pushsquare.com/#article-209207",
-   "https://www.pushsquare.com/#article-209163",
    "https://www.pushsquare.com/#article-209219",
    "https://www.pushsquare.com/#article-209216",
    "https://www.pushsquare.com/#article-209222",
@@ -744,10 +741,12 @@
    "https://www.pushsquare.com/#article-210481",
    "https://www.pushsquare.com/#article-210528",
    "https://www.pushsquare.com/#article-210526",
-   "https://www.pushsquare.com/#article-210513"
+   "https://www.pushsquare.com/#article-210513",
+   "https://www.pushsquare.com/#article-210540",
+   "https://www.pushsquare.com/#article-210537",
+   "https://www.pushsquare.com/#article-210529"
   ],
   "pslifestyle": [
-   "https://www.playstationlifestyle.net/?p=938430",
    "https://www.playstationlifestyle.net/?p=938442",
    "https://www.playstationlifestyle.net/?p=938431",
    "https://www.playstationlifestyle.net/?p=938455",
@@ -1046,7 +1045,8 @@
    "https://www.playstationlifestyle.net/?p=941224",
    "https://www.playstationlifestyle.net/?p=941249",
    "https://www.playstationlifestyle.net/?p=941221",
-   "https://www.playstationlifestyle.net/?p=941216"
+   "https://www.playstationlifestyle.net/?p=941216",
+   "https://www.playstationlifestyle.net/?p=941364"
   ],
   "billbil": [
    "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3mxjn2i36ss2y",
@@ -1098,7 +1098,6 @@
  "deals_ds": {
   "en-US": [
    4993,
-   4993,
    4988,
    4988,
    4989,
@@ -1108,10 +1107,10 @@
    5194,
    5194,
    5195,
+   5195,
    5195
   ],
   "en-SG": [
-   3080,
    3080,
    3081,
    3081,
@@ -1119,6 +1118,7 @@
    3081,
    3081,
    3084,
+   3244,
    3244,
    3244,
    3244,
@@ -1147,5 +1147,5 @@
   "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition"
  ],
  "cho_gui": [],
- "lan_goi_viet": "2026-12-13T01:58:01+07:00"
+ "lan_goi_viet": "2026-12-13T14:55:59+07:00"
 }
