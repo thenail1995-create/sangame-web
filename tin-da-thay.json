@@ -150,18 +150,6 @@
    "urn:uuid:7a1d632d-3860-4893-a7fb-09036dab8d7d"
   ],
   "gematsu": [
-   "https://www.gematsu.com/?p=1088886",
-   "https://www.gematsu.com/?p=1088890",
-   "https://www.gematsu.com/?p=1088639",
-   "https://www.gematsu.com/?p=1088924",
-   "https://www.gematsu.com/?p=1088927",
-   "https://www.gematsu.com/?p=1088638",
-   "https://www.gematsu.com/?p=1088946",
-   "https://www.gematsu.com/?p=1088711",
-   "https://www.gematsu.com/?p=1088465",
-   "https://www.gematsu.com/?p=1088472",
-   "https://www.gematsu.com/?p=1088942",
-   "https://www.gematsu.com/?p=1088550",
    "https://www.gematsu.com/?p=1088642",
    "https://www.gematsu.com/?p=1088954",
    "https://www.gematsu.com/?p=1088654",
@@ -449,15 +437,21 @@
    "https://www.gematsu.com/?p=1093370",
    "https://www.gematsu.com/?p=1093448",
    "https://www.gematsu.com/?p=1093409",
-   "https://www.gematsu.com/?p=1093349"
+   "https://www.gematsu.com/?p=1093349",
+   "https://www.gematsu.com/?p=1093679",
+   "https://www.gematsu.com/?p=1093673",
+   "https://www.gematsu.com/?p=1093655",
+   "https://www.gematsu.com/?p=1093650",
+   "https://www.gematsu.com/?p=1093645",
+   "https://www.gematsu.com/?p=1093642",
+   "https://www.gematsu.com/?p=1093404",
+   "https://www.gematsu.com/?p=1093350",
+   "https://www.gematsu.com/?p=1093403",
+   "https://www.gematsu.com/?p=1092117",
+   "https://www.gematsu.com/?p=1089913",
+   "https://www.gematsu.com/?p=1093514"
   ],
   "pushsquare": [
-   "https://www.pushsquare.com/#article-209297",
-   "https://www.pushsquare.com/#article-209239",
-   "https://www.pushsquare.com/#article-209303",
-   "https://www.pushsquare.com/#article-208363",
-   "https://www.pushsquare.com/#article-208618",
-   "https://www.pushsquare.com/#article-208163",
    "https://www.pushsquare.com/#article-209313",
    "https://www.pushsquare.com/#article-209170",
    "https://www.pushsquare.com/#article-209199",
@@ -751,14 +745,15 @@
    "https://www.pushsquare.com/#article-210626",
    "https://www.pushsquare.com/#article-210623",
    "https://www.pushsquare.com/#article-210562",
-   "https://www.pushsquare.com/#article-167762"
+   "https://www.pushsquare.com/#article-167762",
+   "https://www.pushsquare.com/#article-210654",
+   "https://www.pushsquare.com/#article-210685",
+   "https://www.pushsquare.com/#article-210683",
+   "https://www.pushsquare.com/#article-210550",
+   "https://www.pushsquare.com/#article-210675",
+   "https://www.pushsquare.com/#article-210664"
   ],
   "pslifestyle": [
-   "https://www.playstationlifestyle.net/?p=938557",
-   "https://www.playstationlifestyle.net/?p=938556",
-   "https://www.playstationlifestyle.net/?p=938586",
-   "https://www.playstationlifestyle.net/?p=938595",
-   "https://www.playstationlifestyle.net/?p=938601",
    "https://www.playstationlifestyle.net/?p=938608",
    "https://www.playstationlifestyle.net/?p=938607",
    "https://www.playstationlifestyle.net/?p=938609",
@@ -1053,7 +1048,12 @@
    "https://www.playstationlifestyle.net/?p=941512",
    "https://www.playstationlifestyle.net/?p=941499",
    "https://www.playstationlifestyle.net/?p=941490",
-   "https://www.playstationlifestyle.net/?p=941486"
+   "https://www.playstationlifestyle.net/?p=941486",
+   "https://www.playstationlifestyle.net/?p=941593",
+   "https://www.playstationlifestyle.net/?p=941584",
+   "https://www.playstationlifestyle.net/?p=941580",
+   "https://www.playstationlifestyle.net/?p=941575",
+   "https://www.playstationlifestyle.net/?p=941570"
   ],
   "billbil": [
    "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3mxjn2i36ss2y",
@@ -1106,7 +1106,6 @@
   "en-US": [
    4989,
    4989,
-   4989,
    5194,
    5194,
    5195,
@@ -1115,10 +1114,10 @@
    5195,
    5193,
    4505,
+   4505,
    4505
   ],
   "en-SG": [
-   3081,
    3081,
    3084,
    3244,
@@ -1128,6 +1127,7 @@
    3244,
    3242,
    3242,
+   2653,
    2653,
    2653
   ]
@@ -1143,8 +1143,8 @@
    422,
    422,
    422,
-   422,
    426,
+   427,
    427
   ]
  },
@@ -1154,5 +1154,5 @@
   "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition"
  ],
  "cho_gui": [],
- "lan_goi_viet": "2026-12-16T10:55:29+07:00"
+ "lan_goi_viet": "2026-12-16T22:16:39+07:00"
 }
