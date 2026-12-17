@@ -1,27 +1,6 @@
 [
  {
   "nguon": "Gematsu",
-  "tieu_de": "Cyberpunk: Night City Stories animated anthology series announced",
-  "url": "https://www.gematsu.com/2026/12/cyberpunk-night-city-stories-animated-anthology-series-announced",
-  "ngay": "2026-12-11T10:13:52+07:00",
-  "the_loai": [
-   "Anime",
-   "CD Projekt RED",
-   "Clips",
-   "Cyberpunk 2077",
-   "Cyberpunk: Night City Stories",
-   "Netflix",
-   "The Game Awards 2026",
-   "Trailers"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "CD Projekt RED has announced Cyberpunk: Night City Stories, an eight-episode animated anthology series coming …",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Gematsu",
   "tieu_de": "For the Stars – The Game Awards 2026 trailer, screenshots",
   "url": "https://www.gematsu.com/2026/12/for-the-stars-the-game-awards-2026-trailer-screenshots",
   "ngay": "2026-12-11T10:09:49+07:00",
@@ -1897,7 +1876,8 @@
   "ly_do_hot": "có từ khoá 'PS Plus'",
   "da_viet": false,
   "tom_tat": "Shares biggest successes from this year. Sony says it “can’t wait to show you what’s coming to PS Plus in 2027” as it’s reflected on another big year for its subscription. In a PS Blog post, the platform holder shared some stats about its membership, revealing that more than 2.5 billion hours were logged in PS Plus Extra games alone this year. Read the full article on pushsquare.com",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-18T06:49:14+07:00"
  },
  {
   "nguon": "Push Square",
@@ -1909,7 +1889,8 @@
   "ly_do_hot": "có từ khoá 'GTA'",
   "da_viet": false,
   "tom_tat": "Bank on it. GTA 6 contains many, many collectibles to hunt down across its open world, and among them are collectible cards , of which there are hundreds to find. There are so many, in fact, we're still filling out our GTA 6 guide with all the cards and their locations across Leonida; it's a pretty big undertaking to try and find every last one. Read the full article on pushsquare.com",
-  "goi_y_ps": true
+  "goi_y_ps": true,
+  "da_gui_viet": "2026-12-18T06:49:14+07:00"
  },
  {
   "nguon": "Push Square",
@@ -2112,7 +2093,8 @@
   "ly_do_hot": "có từ khoá 'PS5 Pro'",
   "da_viet": false,
   "tom_tat": "A highly anticipated upcoming PS5 exclusive will be skipping a performance mode, much to the dismay of many console owners. The post PS5, PS5 Pro Players Disappointed as Upcoming Sony Exclusive Targets 30 FPS appeared first on PlayStation LifeStyle .",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-18T06:49:14+07:00"
  },
  {
   "nguon": "PlayStation LifeStyle",
@@ -2134,7 +2116,8 @@
   "ly_do_hot": "có từ khoá 'free'",
   "da_viet": false,
   "tom_tat": "Halo fans who checked out the franchise's first game on PS5 have a new update to look forward to The post Halo PS5’s Massive Free Content Update Out Today appeared first on PlayStation LifeStyle .",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-18T06:49:14+07:00"
  },
  {
   "nguon": "PlayStation LifeStyle",
@@ -3727,5 +3710,26 @@
   "tom_tat": "PlayStation owners can now grab an acclaimed supernatural mystery game at a steep discount The post Chilling PS5 Pro-Enhanced Adventure Game Is 85% Off on PlayStation Store appeared first on PlayStation LifeStyle .",
   "goi_y_ps": false,
   "da_gui_viet": "2026-12-18T03:28:43+07:00"
+ },
+ {
+  "nguon": "PlayStation LifeStyle",
+  "tieu_de": "GTA 6 Fans Uncover Clues to Three Locations That Could Expand the Map",
+  "url": "https://www.playstationlifestyle.net/2026/12/17/gta-6-three-locations-map-expansion-clues",
+  "ngay": "2026-12-18T06:11:00+07:00",
+  "the_loai": [
+   "News",
+   "PS5 News, Rumors, Trophies, Reviews, and More",
+   "CrossPost",
+   "Entertainment and Gaming",
+   "GTA 6",
+   "Rockstar Games",
+   "Video Game News"
+  ],
+  "hot": true,
+  "ly_do_hot": "có từ khoá 'GTA'",
+  "da_viet": false,
+  "tom_tat": "Rockstar Games has delivered one of the most detailed open worlds in GTA 6, but fans think it could have been even bigger. Following the release of the game last month, fans have begun uncovering clues pointing to three locations that may have been cut from the game’s original map. Currently, the game features Vice […] The post GTA 6 Fans Uncover Clues to Three Locations That Could Expand the Map appeared first on PlayStation LifeStyle .",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-18T06:49:14+07:00"
  }
 ]
