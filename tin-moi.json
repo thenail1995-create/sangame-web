@@ -1,91 +1,5 @@
 [
  {
-  "nguon": "Gematsu",
-  "tieu_de": "It Takes Another Two announced for PS5, Xbox Series, Switch 2, and PC",
-  "url": "https://www.gematsu.com/2026/12/it-takes-another-two-announced-for-ps5-xbox-series-switch-2-and-pc",
-  "ngay": "2026-12-11T09:39:53+07:00",
-  "the_loai": [
-   "PC",
-   "PS5",
-   "Switch 2",
-   "Xbox Series",
-   "Clips",
-   "EA",
-   "Game Announce",
-   "Hazelight",
-   "It Takes Another Two",
-   "The Game Awards 2026",
-   "Trailers"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "Publisher Electronic Arts and developer Hazelight have announced It Takes Another Two, a sequel to …",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Gematsu",
-  "tieu_de": "Lords of the Fallen II launches April 29, 2027",
-  "url": "https://www.gematsu.com/2026/12/lords-of-the-fallen-ii-launches-april-29-2027",
-  "ngay": "2026-12-11T09:34:40+07:00",
-  "the_loai": [
-   "PC",
-   "PS5",
-   "Switch 2",
-   "Xbox Series",
-   "CI Games",
-   "Clips",
-   "Hexworks",
-   "Lords of the Fallen II",
-   "Release Dates",
-   "RPG",
-   "The Game Awards 2026",
-   "Trailers"
-  ],
-  "hot": true,
-  "ly_do_hot": "có từ khoá 'launches'",
-  "da_viet": false,
-  "tom_tat": "Soulslike action RPG Lords of the Fallen II will launch for PlayStation 5, Xbox Series, Switch …",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Gematsu",
-  "tieu_de": "The Simpsons: Hit & Run remake announced for PS5, Xbox Series, Switch 2, and PC",
-  "url": "https://www.gematsu.com/2026/12/the-simpsons-hit-run-remake-announced-for-ps5-xbox-series-switch-2-and-pc",
-  "ngay": "2026-12-11T09:30:46+07:00",
-  "the_loai": [
-   "PC",
-   "PS5",
-   "Switch 2",
-   "Xbox Series",
-   "Activision",
-   "Beenox",
-   "Clips",
-   "Game Announce",
-   "Screenshots",
-   "The Game Awards 2026",
-   "The Simpsons: Hit & Run (2027)",
-   "Trailers"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "Publisher Activision and developer Beenox have announced The Simpsons: Hit & Run, a remake of …",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Push Square",
-  "tieu_de": "Round Up: What Was Announced at The Game Awards 2026?",
-  "url": "https://www.pushsquare.com/features/round-up-what-was-announced-at-the-game-awards-2026",
-  "ngay": "2026-12-11T11:45:00+07:00",
-  "the_loai": [],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "All the PS5 reveals in one place. The Game Awards for this year have come to an end, crowning another fantastic year for games. As well as celebrating them all on stage, Geoff Keighley boosted his show with tons of new reveals and announcements. Below, we will reveal everything announced for PS5. For any news and updates relating to Nintendo Switch 2 and Xbox Series X|S specifically, please refer to our sister sites Nintendo Life and Pure Xbox . You can also check out All The Game Awards 2026 Winners through the link. Read the full article on pushsquare.com",
-  "goi_y_ps": false
- },
- {
   "nguon": "Push Square",
   "tieu_de": "Poll: How Would You Rate The Game Awards 2026?",
   "url": "https://www.pushsquare.com/features/poll-how-would-you-rate-the-game-awards-2026",
@@ -2726,7 +2640,8 @@
   "ly_do_hot": "có từ khoá 'GTA'",
   "da_viet": false,
   "tom_tat": "GTA 6 fans have another reason to celebrate as 2026 comes to a close The post GTA 6 Fans Have a Special New Year’s Eve Treat Coming Their Way appeared first on PlayStation LifeStyle .",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-17T16:15:16+07:00"
  },
  {
   "nguon": "PlayStation LifeStyle",
@@ -3077,7 +2992,8 @@
   "ly_do_hot": "có từ khoá 'launches'",
   "da_viet": false,
   "tom_tat": "Zombie shelter survival game Into the Dead: Our Darkest Days will leave Early Access and …",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-17T16:15:16+07:00"
  },
  {
   "nguon": "Gematsu",
@@ -3095,7 +3011,8 @@
   "ly_do_hot": "có từ khoá 'launches'",
   "da_viet": false,
   "tom_tat": "The PlayStation 5 version of mecha fighting game Iron Saga VS will launch on December …",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-17T16:15:16+07:00"
  },
  {
   "nguon": "Gematsu",
@@ -3605,5 +3522,97 @@
   "da_viet": false,
   "tom_tat": "That's mega, man. Mega Man: Dual Override will release on 23rd April for both the PS5 and PS4, with pre-orders open now on the PS Store . Physical versions will also be available for the PS5. A new trailer , embedded below, features almost three minutes of new gameplay – introducing a clutch of new bosses, like Sand Woman and Build Men. Read the full article on pushsquare.com",
   "goi_y_ps": true
+ },
+ {
+  "nguon": "Gematsu",
+  "tieu_de": "Gungrave G.O.R.E: Blood Heat launches March 25, 2027",
+  "url": "https://www.gematsu.com/2026/12/gungrave-gore-blood-heat-launches-march-25-2027",
+  "ngay": "2026-12-17T14:11:14+07:00",
+  "the_loai": [
+   "PC",
+   "PS5",
+   "Xbox Series",
+   "Clips",
+   "Gungrave G.O.R.E: Blood Heat",
+   "Release Dates",
+   "Shooter",
+   "Studio Iggymob",
+   "TPS",
+   "Trailers"
+  ],
+  "hot": true,
+  "ly_do_hot": "có từ khoá 'launches'",
+  "da_viet": false,
+  "tom_tat": "Gungrave G.O.R.E: Blood Heat, the fully rebuilt version of Gungrave G.O.R.E, will launch for PlayStation …",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-17T16:15:16+07:00"
+ },
+ {
+  "nguon": "Gematsu",
+  "tieu_de": "The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero remakes announced",
+  "url": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-in-the-sky-the-3rd-and-the-legend-of-heroes-trails-from-zero-remakes-announced",
+  "ngay": "2026-12-17T12:01:32+07:00",
+  "the_loai": [
+   "Industry",
+   "Promote",
+   "Falcom",
+   "Game Announce",
+   "RPG",
+   "Trails (series)",
+   "Trails from Zero",
+   "Trails in the Sky 3rd Chapter"
+  ],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "Falcom has greenlit full-scale remakes of The Legend of Heroes: Trails in the Sky the …",
+  "goi_y_ps": false
+ },
+ {
+  "nguon": "Gematsu",
+  "tieu_de": "The Legend of Heroes: Trails beyond the Horizon II announced for PS5, Switch 2, and PC",
+  "url": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-beyond-the-horizon-ii-announced-for-ps5-switch-2-and-pc",
+  "ngay": "2026-12-17T12:00:11+07:00",
+  "the_loai": [
+   "PC",
+   "Promote",
+   "PS5",
+   "Switch 2",
+   "Falcom",
+   "Game Announce",
+   "RPG",
+   "The Legend of Heroes: Trails beyond the Horizon II",
+   "Trails (series)"
+  ],
+  "hot": true,
+  "ly_do_hot": "có từ khoá 'Horizon'",
+  "da_viet": false,
+  "tom_tat": "Falcom has announced The Legend of Heroes: Trails beyond the Horizon II for PlayStation 5, …",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-17T16:15:16+07:00"
+ },
+ {
+  "nguon": "Gematsu",
+  "tieu_de": "Melty Blood: Type Lumina shipments and digital sales top 700,000",
+  "url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-700000",
+  "ngay": "2026-12-17T11:21:28+07:00",
+  "the_loai": [
+   "PC",
+   "PS4",
+   "Switch",
+   "Xbox One",
+   "Aniplex",
+   "Fighting Games",
+   "French-Bread",
+   "Lasengle",
+   "Melty Blood: Type Lumina",
+   "Sales",
+   "Type-Moon"
+  ],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "Total shipments and digital sales for Melty Blood: Type Lumina have surpassed 700,000 units worldwide, …",
+  "goi_y_ps": false
  }
 ]
