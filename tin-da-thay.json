@@ -153,10 +153,6 @@
    "urn:uuid:7a1d632d-3860-4893-a7fb-09036dab8d7d"
   ],
   "gematsu": [
-   "https://www.gematsu.com/?p=1089315",
-   "https://www.gematsu.com/?p=1089373",
-   "https://www.gematsu.com/?p=1089364",
-   "https://www.gematsu.com/?p=1089361",
    "https://www.gematsu.com/?p=1089517",
    "https://www.gematsu.com/?p=1089502",
    "https://www.gematsu.com/?p=1089464",
@@ -452,10 +448,13 @@
    "https://www.gematsu.com/?p=1093965",
    "https://www.gematsu.com/?p=1093351",
    "https://www.gematsu.com/?p=1093971",
-   "https://www.gematsu.com/?p=1093706"
+   "https://www.gematsu.com/?p=1093706",
+   "https://www.gematsu.com/?p=1094049",
+   "https://www.gematsu.com/?p=1094043",
+   "https://www.gematsu.com/?p=1094039",
+   "https://www.gematsu.com/?p=1094033"
   ],
   "pushsquare": [
-   "https://www.pushsquare.com/#article-209403",
    "https://www.pushsquare.com/#article-209416",
    "https://www.pushsquare.com/#article-209396",
    "https://www.pushsquare.com/#article-209426",
@@ -754,7 +753,8 @@
    "https://www.pushsquare.com/#article-210771",
    "https://www.pushsquare.com/#article-210770",
    "https://www.pushsquare.com/#article-210767",
-   "https://www.pushsquare.com/#article-210246"
+   "https://www.pushsquare.com/#article-210246",
+   "https://www.pushsquare.com/#article-210772"
   ],
   "pslifestyle": [
    "https://www.playstationlifestyle.net/?p=938694",
@@ -1108,7 +1108,6 @@
  "deals_ds": {
   "en-US": [
    5195,
-   5195,
    5193,
    4505,
    4505,
@@ -1118,10 +1117,10 @@
    4505,
    4505,
    4505,
-   4505
+   4505,
+   4504
   ],
   "en-SG": [
-   3244,
    3242,
    3242,
    2653,
@@ -1130,6 +1129,7 @@
    2653,
    2653,
    2653,
+   2683,
    2683,
    2683,
    2683
@@ -1139,8 +1139,8 @@
   "en-SG": [
    422,
    422,
-   422,
    426,
+   427,
    427,
    427,
    427,
@@ -1157,5 +1157,5 @@
   "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition"
  ],
  "cho_gui": [],
- "lan_goi_viet": "2026-12-18T06:49:14+07:00"
+ "lan_goi_viet": "2026-12-18T10:02:56+07:00"
 }
