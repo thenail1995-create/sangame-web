@@ -762,7 +762,6 @@
    "https://www.pushsquare.com/#article-210795"
   ],
   "pslifestyle": [
-   "https://www.playstationlifestyle.net/?p=938743",
    "https://www.playstationlifestyle.net/?p=938744",
    "https://www.playstationlifestyle.net/?p=938746",
    "https://www.playstationlifestyle.net/?p=938773",
@@ -1061,7 +1060,8 @@
    "https://www.playstationlifestyle.net/?p=941725",
    "https://www.playstationlifestyle.net/?p=941753",
    "https://www.playstationlifestyle.net/?p=941750",
-   "https://www.playstationlifestyle.net/?p=941749"
+   "https://www.playstationlifestyle.net/?p=941749",
+   "https://www.playstationlifestyle.net/?p=941798"
   ],
   "billbil": [
    "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3mxjn2i36ss2y",
@@ -1120,8 +1120,8 @@
    4505,
    4505,
    4505,
-   4505,
    4504,
+   4543,
    4543,
    4543,
    4543
@@ -1131,7 +1131,7 @@
    2653,
    2653,
    2653,
-   2653,
+   2683,
    2683,
    2683,
    2683,
@@ -1163,5 +1163,5 @@
   "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition"
  ],
  "cho_gui": [],
- "lan_goi_viet": "2026-12-19T03:27:27+07:00"
+ "lan_goi_viet": "2026-12-19T06:51:05+07:00"
 }
