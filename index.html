@@ -672,10 +672,13 @@ p.phu .ic{width:14px;height:14px;vertical-align:-2px;margin-right:2px;color:var(
 .khoi-giam.khoi-keo-ps .ghi-gia a{color:var(--ngoc);font-weight:600}
 @media (min-width:600px){.khoi-giam.khoi-keo-ps .ds-bia-gia{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (min-width:720px){.khoi-giam.khoi-keo-ps .ds-bia-gia{grid-template-columns:repeat(6,minmax(0,1fr))}}
-/* Hướng dẫn GTA 6 (19/12/2026): chỉ chữ, không ảnh game (luật fan Rockstar), dẫn sang gta6.sangame.com.vn */
+/* Hướng dẫn GTA 6 (19/12/2026): biểu tượng SVG tự vẽ, không ảnh game (luật fan Rockstar), dẫn sang gta6.sangame.com.vn */
 .gta6-tc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.gta6-tc a{display:grid;gap:2px;text-decoration:none;background:var(--the);border:1px solid var(--vien);border-left:4px solid #E5397B;border-radius:12px;padding:14px 16px}
-.gta6-tc a:hover{border-color:#E5397B}
+.gta6-tc a{display:flex;align-items:center;gap:14px;text-decoration:none;background:var(--the);border:1px solid var(--vien);border-radius:14px;padding:14px 16px;transition:border-color .15s,transform .15s}
+.gta6-tc a:hover{border-color:var(--m);transform:translateY(-2px)}
+.gta6-tc .ic{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;color:var(--m);background:var(--n)}
+.gta6-tc .ic svg{width:30px;height:30px}
+.gta6-tc .tx{display:grid;gap:2px;min-width:0}
 .gta6-tc b{font-size:15px}
 .gta6-tc small{font-size:12.5px;color:var(--phu)}
 /* Công cụ: 4 thẻ ngang */
@@ -696,6 +699,9 @@ p.phu .ic{width:14px;height:14px;vertical-align:-2px;margin-right:2px;color:var(
   .o-nen b{font-size:15px}
   .cong-cu-tc{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
   .gta6-tc{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .gta6-tc a{flex-direction:column;align-items:flex-start;gap:10px;padding:12px}
+  .gta6-tc .ic{width:44px;height:44px;border-radius:12px}
+  .gta6-tc .ic svg{width:26px;height:26px}
 }
 
 </style>
@@ -735,12 +741,12 @@ p.phu .ic{width:14px;height:14px;vertical-align:-2px;margin-right:2px;color:var(
     <div class="dau-khoi"><div><h2>Hướng dẫn GTA 6 tiếng Việt</h2><span class="nhan-khoi">Trang hướng dẫn riêng của Săn Game</span></div>
       <a class="xem-het" href="https://gta6.sangame.com.vn/">Xem tất cả<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
     <div class="gta6-tc">
-      <a href="https://gta6.sangame.com.vn/bat-dau/"><b>Mới chơi? Bắt đầu ở đây</b><small>Nút bấm PS5, Xbox và từ hay gặp</small></a>
-      <a href="https://gta6.sangame.com.vn/chuong-1/"><b>Chương 1: 11 việc dễ mất</b><small>Làm trước nhiệm vụ Tourist Trap</small></a>
-      <a href="https://gta6.sangame.com.vn/tien/giu-tien-qua-chuong-1/"><b>Giữ tiền qua Chương 1</b><small>4 bước mang tiền sang Chương 2</small></a>
-      <a href="https://gta6.sangame.com.vn/ma-ket/"><b>13 mã két sắt cố định</b><small>Két hang ổ băng đảng, két nhiệm vụ</small></a>
-      <a href="https://gta6.sangame.com.vn/cuop/"><b>Cướp &amp; giữ tiền</b><small>Chết hay bị bắt thì mất gì</small></a>
-      <a href="https://gta6.sangame.com.vn/meo/"><b>Mã cheat GTA 6</b><small>Cách nhập mã, mã nào tắt cúp</small></a>
+      <a href="https://gta6.sangame.com.vn/bat-dau/" style="--m:#E5397B;--n:#FCE7F0"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9h3M8.5 7.5v3"/><circle cx="15.5" cy="8.5" r=".9" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".9" fill="currentColor"/><path d="M6.5 5h11a4 4 0 0 1 3.9 3.1l1 4.8a2.6 2.6 0 0 1-4.6 2.2L16 13H8l-1.8 2.1a2.6 2.6 0 0 1-4.6-2.2l1-4.8A4 4 0 0 1 6.5 5z"/></svg></span><span class="tx"><b>Mới chơi? Bắt đầu ở đây</b><small>Nút bấm PS5, Xbox và từ hay gặp</small></span></a>
+      <a href="https://gta6.sangame.com.vn/chuong-1/" style="--m:#F08A24;--n:#FEF0E1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="m8.5 10 1.5 1.5L13 8.5M8.5 16l1.5 1.5L13 14.5M15 10.5h1.5M15 16.5h1.5"/></svg></span><span class="tx"><b>Chương 1: 11 việc dễ mất</b><small>Làm trước nhiệm vụ Tourist Trap</small></span></a>
+      <a href="https://gta6.sangame.com.vn/tien/giu-tien-qua-chuong-1/" style="--m:#7C4DDB;--n:#EFE9FB"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5V18a2 2 0 0 0 2 2h13a1 1 0 0 0 1-1v-3"/><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5H17v3"/><path d="M20 8H6.5A2.5 2.5 0 0 1 4 7.5"/><path d="M20 11h-4a2 2 0 0 0 0 4h4z"/></svg></span><span class="tx"><b>Giữ tiền qua Chương 1</b><small>4 bước mang tiền sang Chương 2</small></span></a>
+      <a href="https://gta6.sangame.com.vn/ma-ket/" style="--m:#0E9F9A;--n:#E2F4F3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="16" rx="2"/><circle cx="11" cy="11.5" r="3.6"/><path d="M11 7.9v1.3M11 13.8v1.3M7.4 11.5h1.3M13.3 11.5h1.3M18 9v5M6 19.5V21M16 19.5V21"/></svg></span><span class="tx"><b>13 mã két sắt cố định</b><small>Két hang ổ băng đảng, két nhiệm vụ</small></span></a>
+      <a href="https://gta6.sangame.com.vn/cuop/" style="--m:#0067C8;--n:#E1EDF9"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6l-1.5 3.5h-3z"/><path d="M10.5 6.5C6 8.5 4 12.5 4 15.5 4 19 7 21 12 21s8-2 8-5.5c0-3-2-7-6.5-9"/><path d="M13.8 11.3c-.4-.6-1-.9-1.8-.9-1 0-1.8.6-1.8 1.4 0 1.9 3.7 1 3.7 2.9 0 .8-.8 1.4-1.9 1.4-.8 0-1.5-.4-1.9-1M12 9.4v1M12 16.1v1"/></svg></span><span class="tx"><b>Cướp &amp; giữ tiền</b><small>Chết hay bị bắt thì mất gì</small></span></a>
+      <a href="https://gta6.sangame.com.vn/meo/" style="--m:#16A34A;--n:#E3F4E9"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="m7 10 2.5 2L7 14M12 14.5h4.5"/></svg></span><span class="tx"><b>Mã cheat GTA 6</b><small>Cách nhập mã, mã nào tắt cúp</small></span></a>
     </div>
   </section>
 
