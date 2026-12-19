@@ -1,51 +1,5 @@
 [
  {
-  "nguon": "Gematsu",
-  "tieu_de": "This Week’s Japanese Game Releases: Silver Palace, SUNSOFT is Back! Retro Game Selection 2, more",
-  "url": "https://www.gematsu.com/2026/12/this-weeks-japanese-game-releases-silver-palace-sunsoft-is-back-retro-game-selection-2-more",
-  "ngay": "2026-12-14T01:57:50+07:00",
-  "the_loai": [
-   "PC",
-   "PS4",
-   "PS5",
-   "Switch",
-   "Switch 2",
-   "Xbox One",
-   "Xbox Series",
-   "Weekly Japanese Game Releases"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "Silver Palace for PlayStation 5, PC, iOS, and Android, and SUNSOFT is Back! Retro Game …",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Gematsu",
-  "tieu_de": "Halo: Campaign Evolved ‘Firefight’ update launches December 15",
-  "url": "https://www.gematsu.com/2026/12/halo-campaign-evolved-firefight-update-launches-december-15",
-  "ngay": "2026-12-13T01:45:33+07:00",
-  "the_loai": [
-   "PC",
-   "PS5",
-   "Xbox Series",
-   "Clips",
-   "FPS",
-   "Halo Studios",
-   "Halo: Campaign Evolved",
-   "Microsoft",
-   "Release Dates",
-   "Shooter",
-   "Trailers"
-  ],
-  "hot": true,
-  "ly_do_hot": "có từ khoá 'launches'",
-  "da_viet": false,
-  "tom_tat": "Publisher Xbox Game Studios and developer Halo Studios will release the “Firefight” update for Halo: …",
-  "goi_y_ps": false,
-  "da_gui_viet": "2026-12-14T06:42:09+07:00"
- },
- {
   "nguon": "Push Square",
   "tieu_de": "Stellar Blade Fans Will Want to Keep a Close Eye on Vindictus: Defying Fate",
   "url": "https://www.pushsquare.com/news/2026/12/stellar-blade-fans-will-want-to-keep-a-close-eye-on-vindictus-defying-fate",
@@ -2412,7 +2366,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "Nippon Ichi Software has announced rural life simulation game Village in the Shade downloadable content …",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-20T02:08:41+07:00"
  },
  {
   "nguon": "Gematsu",
@@ -2777,7 +2732,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "A slice of Heaven. A playable demo for Stranger Than Heaven has arrived on PS5, letting players put RGG Studio's latest through its paces ahead of its full release next month. As its name suggests, the 'Prologue Demo' gives you access to the action game's opening, and yes, you can carry your progress over to the title proper. Read the full article on pushsquare.com",
-  "goi_y_ps": true
+  "goi_y_ps": true,
+  "da_gui_viet": "2026-12-20T02:08:41+07:00"
  },
  {
   "nguon": "Push Square",
@@ -2822,7 +2778,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "Two popular fantasy RPGs that originally launched on the PlayStation Portable are getting full PS5 remakes. Nihon Falcom has announced The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero following the successful relaunch of 1st Chapter and 2nd Chapter. PS5 RPGs The Legend of Heroes: Trails […] The post Pair of Beloved PSP RPGs Getting Full PS5 Remakes appeared first on PlayStation LifeStyle .",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-20T02:08:41+07:00"
  },
  {
   "nguon": "PlayStation LifeStyle",
@@ -3785,5 +3742,31 @@
   "tom_tat": "DungeonBox! Merge Match March! Creature Kitchen! Next week is the final week before Xmas, so you’d expect the PS Store to take a break. And it is – kinda. There are a few new titles making their way out, but the highlight is probably the remaining PS Plus Extra additions for subscribers in the UK, USA, and Japan. Read the full article on pushsquare.com",
   "goi_y_ps": false,
   "da_gui_viet": "2026-12-19T22:11:50+07:00"
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "'This Is an Inside Job': PS5's Social Engineering Scandal Gets Bleaker by the Day",
+  "url": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day",
+  "ngay": "2026-12-20T01:30:00+07:00",
+  "the_loai": [],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "Accusations of user info being leaked or sold. We’ve known all year that PlayStation has a huge problem with social engineering , but I think this issue gets bleaker as more information comes to light. The most remarkable thing to me is that it keeps happening, despite many prominent users in the PlayStation community bringing it to the public’s attention this year. Read the full article on pushsquare.com",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-20T02:08:41+07:00"
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "PS5's Most Pre-Ordered 2027 Games Puts God of War Laufey on Top",
+  "url": "https://www.pushsquare.com/news/2026/12/ps5s-most-pre-ordered-2027-games-puts-god-of-war-laufey-on-top",
+  "ngay": "2026-12-20T01:00:00+07:00",
+  "the_loai": [],
+  "hot": true,
+  "ly_do_hot": "có từ khoá 'God of War'",
+  "da_viet": false,
+  "tom_tat": "No Kratos? No problem. Even with a new playable protagonist, God of War Laufey looks set to dominate the PS5 in 2027, as Alinea Analytics tips the title to be the most pre-ordered release heading into the New Year. As always with the research firm, it’s worth noting that its numbers are not official, and are just estimates based on its own internal algorithm. It hasn’t communicated officially how it tracks this data, although it certainly doesn’t have access to official information on Sony’s backend. Read the full article on pushsquare.com",
+  "goi_y_ps": true,
+  "da_gui_viet": "2026-12-20T02:08:41+07:00"
  }
 ]
