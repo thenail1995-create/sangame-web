@@ -1,56 +1,5 @@
 [
  {
-  "nguon": "PlayStation Blog",
-  "tieu_de": "Behind the scenes of Outbound’s Meet the Locals update, out today on PS5",
-  "url": "https://blog.playstation.com/2026/12/14/behind-the-scenes-of-outbounds-meet-the-locals-update-out-today-on-ps5/",
-  "ngay": "2026-12-14T22:00:47+07:00",
-  "the_loai": [
-   "PS5",
-   "Uncategorized",
-   "Outbound",
-   "Silver Lining Interactive"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "da_gui_viet": "2026-12-15T15:32:52+07:00"
- },
- {
-  "nguon": "PlayStation Blog",
-  "tieu_de": "7 independent games from 2026 that delighted the PlayStation Indies team",
-  "url": "https://blog.playstation.com/2026/12/14/7-independent-games-from-2026-that-delighted-the-playstation-indies-team/",
-  "ngay": "2026-12-14T21:01:03+07:00",
-  "the_loai": [
-   "PS5",
-   "Big Walk",
-   "Cairn",
-   "Denshattack!",
-   "Hades II",
-   "Mixtape",
-   "Queen's Domain",
-   "Valor Mortis"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "da_gui_viet": "2026-12-15T15:32:52+07:00"
- },
- {
-  "nguon": "PlayStation Blog",
-  "tieu_de": "PBA Pro Bowling 2027 rolls onto PS5 December 17",
-  "url": "https://blog.playstation.com/2026/12/14/pba-pro-bowling-2027-rolls-onto-ps5-december-17/",
-  "ngay": "2026-12-14T20:00:11+07:00",
-  "the_loai": [
-   "PS5",
-   "Farsight Studios",
-   "PBA Pro Bowling 2027"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "da_gui_viet": "2026-12-15T15:32:52+07:00"
- },
- {
   "nguon": "Gematsu",
   "tieu_de": "Medabots Classics Plus for PC now available in Japan",
   "url": "https://www.gematsu.com/2026/12/medabots-classics-plus-for-pc-now-available-in-japan",
@@ -3775,5 +3724,43 @@
   "da_viet": false,
   "tom_tat": "Laufey's Collector's Box and FlexStrike among them. Sony says it will launch an “enhanced shopping experience” on PS Direct in 2027, but several pre-orders have seemingly been cancelled in the process. God of War Laufey’s Collector’s Box and the PS5’s perpetually delayed arcade stick FlexStrike are among the products caught in the crossfire. Read the full article on pushsquare.com",
   "goi_y_ps": false
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "PS5 Gets Cosy with New Animated Wallpaper, Complete with ASMR Sounds",
+  "url": "https://www.pushsquare.com/news/2026/12/ps5-gets-cosy-with-new-animated-wallpaper-complete-with-asmr-sounds",
+  "ngay": "2026-12-20T22:15:00+07:00",
+  "the_loai": [],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "This is fire. If you’re planning to have your PS5 running a lot of the holidays, why not deck it out with a festive hearth? Sony’s added a new animated Welcome Hub wallpaper featuring a roaring fireplace and crackling ASMR sound effects. Read the full article on pushsquare.com",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-21T00:25:54+07:00"
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "Free PS5 Open World Ananta's Microtransactions Revealed",
+  "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
+  "ngay": "2026-12-20T20:30:00+07:00",
+  "the_loai": [],
+  "hot": true,
+  "ly_do_hot": "có từ khoá 'free'",
+  "da_viet": false,
+  "tom_tat": "Cosmix invasion. There have been massive questions about how free-to-play open world Ananta will be monetised, and finally we have our first look. As part of its pre-release listing, the App Store has assigned several microtransactions to the NetEase published title, which give us a look at the type of currencies that will be available in the final game. Read the full article on pushsquare.com",
+  "goi_y_ps": true,
+  "da_gui_viet": "2026-12-21T00:25:54+07:00"
+ },
+ {
+  "nguon": "PS Store",
+  "tieu_de": "PS Store (SG) vừa mở đợt giảm giá mới (2683 → 8728 món)",
+  "url": "https://store.playstation.com/en-sg/category/3f772501-f6f8-49b7-abac-874a88ca4897/1",
+  "ngay": "2026-12-21T00:25:53+07:00",
+  "the_loai": [
+   "PS Store"
+  ],
+  "hot": true,
+  "ly_do_hot": "số món giảm giá tăng 225% so với đỉnh 12 lần gần nhất",
+  "da_viet": false
  }
 ]
