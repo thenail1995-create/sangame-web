@@ -1,69 +1,6 @@
 [
  {
   "nguon": "Gematsu",
-  "tieu_de": "Medabots Classics Plus for PC now available in Japan",
-  "url": "https://www.gematsu.com/2026/12/medabots-classics-plus-for-pc-now-available-in-japan",
-  "ngay": "2026-12-15T10:49:11+07:00",
-  "the_loai": [
-   "PC",
-   "Game Release",
-   "Imagineer",
-   "Japan",
-   "Medabots Classics Plus",
-   "Release Dates",
-   "RPG",
-   "SUCCESS Corporation"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "The PC version of Medabots Classics Plus is now available in both Kabuto Ver. and …",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Gematsu",
-  "tieu_de": "Danganronpa 2×2 details Free Time Events, Island Mode",
-  "url": "https://www.gematsu.com/2026/12/danganronpa-2x2-details-free-time-events-island-mode",
-  "ngay": "2026-12-15T10:33:39+07:00",
-  "the_loai": [
-   "PC",
-   "PS5",
-   "Switch",
-   "Switch 2",
-   "Xbox Series",
-   "Danganronpa (series)",
-   "Danganronpa 2x2",
-   "Gemdrops",
-   "Screenshots",
-   "Spike Chunsoft"
-  ],
-  "hot": true,
-  "ly_do_hot": "có từ khoá 'free'",
-  "da_viet": false,
-  "tom_tat": "Publisher Spike Chunsoft and developer Gemdrops have released new information and screenshots for Danganronpa 2×2 …",
-  "goi_y_ps": false,
-  "da_gui_viet": "2026-12-15T15:32:52+07:00"
- },
- {
-  "nguon": "Gematsu",
-  "tieu_de": "SNES – Nintendo Classics adds Dragon View, Mr. Nutz, and Umihara Kawase",
-  "url": "https://www.gematsu.com/2026/12/snes-nintendo-classics-adds-dragon-view-mr-nutz-and-umihara-kawase",
-  "ngay": "2026-12-15T08:08:24+07:00",
-  "the_loai": [
-   "Switch",
-   "Clips",
-   "Nintendo Switch Online",
-   "Super Nintendo Entertainment System – Nintendo Classics",
-   "Trailers"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "Dragon View, Mr. Nutz, and Umihara Kawase are now available as part of the Super Nintendo Entertainment …",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Gematsu",
   "tieu_de": "Forza Horizon 6 expansion ‘Racers Paradise’ – 15 minutes of gameplay",
   "url": "https://www.gematsu.com/2026/12/forza-horizon-6-expansion-racers-paradise-15-minutes-of-gameplay",
   "ngay": "2026-12-14T22:19:31+07:00",
@@ -3761,6 +3698,55 @@
   ],
   "hot": true,
   "ly_do_hot": "số món giảm giá tăng 225% so với đỉnh 12 lần gần nhất",
+  "da_viet": false
+ },
+ {
+  "nguon": "PlayStation Blog",
+  "tieu_de": "PlayStation Store’s Holiday Sale promotion starts December 21",
+  "url": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/",
+  "ngay": "2026-12-21T20:00:13+07:00",
+  "the_loai": [
+   "PS5",
+   "Holiday Sale"
+  ],
+  "hot": true,
+  "ly_do_hot": "có từ khoá 'sale'",
+  "da_viet": false,
+  "da_gui_viet": "2026-12-21T20:19:38+07:00"
+ },
+ {
+  "nguon": "PlayStation LifeStyle",
+  "tieu_de": "PlayStation Support Agents Suspected of Aiding Hackers",
+  "url": "https://www.playstationlifestyle.net/2026/12/21/playstation-support-agents-allegedly-aid-hackers",
+  "ngay": "2026-12-21T20:00:00+07:00",
+  "the_loai": [
+   "News",
+   "PS4 News, Trophies, Reviews, and More",
+   "PS5 News, Rumors, Trophies, Reviews, and More",
+   "PSN",
+   "PSN / PlayStation Network News, Status, Updates, and Downtime",
+   "Entertainment and Gaming",
+   "PlayStation",
+   "Sony Interactive Entertainment",
+   "Video Game News"
+  ],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "In a new twist in the ongoing PlayStation social engineering scandal, Sony‘s own support agents are now suspected of aiding hackers. In recent months, there’s been a significant increase in players losing their PlayStation accounts as miscreants use account holders’ basic public information to pose as the owner, then pretend they forgot their passwords to […] The post PlayStation Support Agents Suspected of Aiding Hackers appeared first on PlayStation LifeStyle .",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-21T20:19:38+07:00"
+ },
+ {
+  "nguon": "PS Store",
+  "tieu_de": "PS Store (US) vừa mở đợt giảm giá mới (4543 → 10000 món)",
+  "url": "https://store.playstation.com/en-us/category/3f772501-f6f8-49b7-abac-874a88ca4897/1",
+  "ngay": "2026-12-21T20:19:38+07:00",
+  "the_loai": [
+   "PS Store"
+  ],
+  "hot": true,
+  "ly_do_hot": "số món giảm giá tăng 120% so với đỉnh 12 lần gần nhất",
   "da_viet": false
  }
 ]
