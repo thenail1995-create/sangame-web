@@ -101,7 +101,7 @@ jobs:
         timeout-minutes: 5
         env:
           NTFY_TIN: ${{ secrets.NTFY_TIN }}
-          SG_TIN_URL: https://qkpbokksubmqvinetdtv.supabase.co/functions/v1/sg-tin
+          SG_TIN_URL: https://sangame-may-chu.thenail-nail.workers.dev/functions/v1/sg-tin  # 22/12/2026: chuyển từ Supabase sang Cloudflare (Worker sangame-may-chu + D1)
           SG_TIN_KHOA: ${{ secrets.SG_TIN_KHOA }}
         run: python3 ma/.github/theo-doi/theo_doi_social.py --dir trang-thai-social
 

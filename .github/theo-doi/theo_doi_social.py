@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Máy bắt tin social Săn Game: đọc YouTube/Bluesky/RSS của các tài khoản game lớn, gom cụm, chấm điểm,
-báo ntfy cụm nóng, ghi sổ lên Supabase (qua hàm sg-tin) cho hub theo dõi. (14/10/2026)
+báo ntfy cụm nóng, ghi sổ lên Cloudflare D1 (qua hàm sg-tin của Worker sangame-may-chu, từ 22/12/2026; trước đó Supabase) cho hub theo dõi. (14/10/2026)
 
 Chạy: python3 theo_doi_social.py [--dir <thư mục trạng thái>] [--thu]
   --thu : chế độ khô — đọc nguồn thật, in bảng, KHÔNG ntfy, KHÔNG POST, KHÔNG ghi file.
