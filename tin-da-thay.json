@@ -765,7 +765,6 @@
    "https://www.pushsquare.com/#article-210890"
   ],
   "pslifestyle": [
-   "https://www.playstationlifestyle.net/?p=938825",
    "https://www.playstationlifestyle.net/?p=938848",
    "https://www.playstationlifestyle.net/?p=938885",
    "https://www.playstationlifestyle.net/?p=938863",
@@ -1064,7 +1063,8 @@
    "https://www.playstationlifestyle.net/?p=941814",
    "https://www.playstationlifestyle.net/?p=941864",
    "https://www.playstationlifestyle.net/?p=941854",
-   "https://www.playstationlifestyle.net/?p=941845"
+   "https://www.playstationlifestyle.net/?p=941845",
+   "https://www.playstationlifestyle.net/?p=941838"
   ],
   "billbil": [
    "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3mxjn2i36ss2y",
@@ -1123,17 +1123,16 @@
    4543,
    4543,
    4543,
-   4543,
    10000,
    10000,
    10000,
+   9311,
    9311,
    9311
   ],
   "en-SG": [
    2683,
    2683,
-   2683,
    8728,
    8728,
    8728,
@@ -1141,6 +1140,7 @@
    8728,
    6079,
    6079,
+   6080,
    6080,
    6080
   ]
