@@ -1,97 +1,6 @@
 [
  {
   "nguon": "Gematsu",
-  "tieu_de": "Rideshare “Stimulator” launches February 9, 2027",
-  "url": "https://www.gematsu.com/2026/12/rideshare-stimulator-launches-february-9-2027",
-  "ngay": "2026-12-16T20:21:34+07:00",
-  "the_loai": [
-   "Luna",
-   "PC",
-   "PS5",
-   "Xbox Series",
-   "Clips",
-   "Release Dates",
-   "Rideshare \"Stimulator\"",
-   "Saber Interactive",
-   "Trailers",
-   "UNIGINE"
-  ],
-  "hot": true,
-  "ly_do_hot": "có từ khoá 'launches'",
-  "da_viet": false,
-  "tom_tat": "Rideshare “Stimulator” will launch for PlayStation 5, Xbox Series, PC via Steam, and Luna on …",
-  "goi_y_ps": false,
-  "da_gui_viet": "2026-12-16T22:16:39+07:00"
- },
- {
-  "nguon": "Gematsu",
-  "tieu_de": "Bless You Again launches January 26, 2027",
-  "url": "https://www.gematsu.com/2026/12/bless-you-again-launches-january-26-2027",
-  "ngay": "2026-12-16T19:00:27+07:00",
-  "the_loai": [
-   "PC",
-   "Bless You Again",
-   "Clips",
-   "Gino Inc.",
-   "Release Dates",
-   "Trailers"
-  ],
-  "hot": true,
-  "ly_do_hot": "có từ khoá 'launches'",
-  "da_viet": false,
-  "tom_tat": "Anime-style 3D roguelite action game Bless You Again will launch for PC via Steam on …",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Gematsu",
-  "tieu_de": "Fate/EXTRA Record ‘Combat Guide: Caster’ trailer",
-  "url": "https://www.gematsu.com/2026/12/fate-extra-record-combat-guide-caster-trailer",
-  "ngay": "2026-12-16T18:00:56+07:00",
-  "the_loai": [
-   "PC",
-   "PS4",
-   "PS5",
-   "Switch",
-   "Switch 2",
-   "Aniplex",
-   "Clips",
-   "Fate (series)",
-   "Fate/EXTRA Record",
-   "Meteorise",
-   "RPG",
-   "Trailers",
-   "Type-Moon"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "Publisher Aniplex and developers Meteorise and TYPE-MOON have released a new trailer for Fate/EXTRA Record …",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Gematsu",
-  "tieu_de": "Console Archives Nekozamurai launches December 17",
-  "url": "https://www.gematsu.com/2026/12/console-archives-nekozamurai-launches-december-17",
-  "ngay": "2026-12-16T17:10:36+07:00",
-  "the_loai": [
-   "PS5",
-   "Switch 2",
-   "Clips",
-   "Console Archives",
-   "Console Archives Nekozamurai",
-   "Hamster Corporation",
-   "Release Dates",
-   "Trailers"
-  ],
-  "hot": true,
-  "ly_do_hot": "có từ khoá 'launches'",
-  "da_viet": false,
-  "tom_tat": "Console Archives Nekozamurai will launch for PlayStation 5 and Switch 2 on December 17 for $7.99 …",
-  "goi_y_ps": false,
-  "da_gui_viet": "2026-12-17T09:52:22+07:00"
- },
- {
-  "nguon": "Gematsu",
   "tieu_de": "Muramasa: Revenant Blades ‘The Tale of Kisuke’ gameplay",
   "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-kisuke-gameplay",
   "ngay": "2026-12-16T16:00:42+07:00",
@@ -3472,7 +3381,8 @@
   "ly_do_hot": "có từ khoá 'launches'",
   "da_viet": false,
   "tom_tat": "Arcade Archives 2 Gaiapolis will launch for PlayStation 5, Xbox Series, and Switch 2, and Arcade …",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-24T04:43:01+07:00"
  },
  {
   "nguon": "Gematsu",
@@ -3706,5 +3616,75 @@
   "tom_tat": "2025’s most popular PS5 and PS4 game, which earned several GOTY nominations, is dropping another free expansion. Hollow Knight: Silksong‘s “Steelslayer” DLC follows the free Sea of Sorrow expansion, which is out now. PS5, PS4 game Hollow Knight: Silksong’s free ‘Steelslayer’ expansion coming in 2027 Hollow Knight: Silksong – Steelslayer will release sometime in 2027. […] The post 2025’s Biggest Hit PS5 Game Surprises Fans With Free Expansion appeared first on PlayStation LifeStyle .",
   "goi_y_ps": false,
   "da_gui_viet": "2026-12-23T23:49:59+07:00"
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "Game of the Year: Best PS5 Indie Game of 2026",
+  "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-indie-game-of-2026",
+  "ngay": "2026-12-24T03:00:00+07:00",
+  "the_loai": [],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "Give it up for the little guys. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 indie game of 2026 . Bronze Trophy: Silver Pines Read the full article on pushsquare.com",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-24T04:43:01+07:00"
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "'Thank You for Your Admirable Patience': Truck Simulator Devs Give Update on PS5 Ports",
+  "url": "https://www.pushsquare.com/news/2026/12/thank-you-for-your-admirable-patience-truck-simulator-devs-give-update-on-ps5-ports",
+  "ngay": "2026-12-24T00:00:00+07:00",
+  "the_loai": [],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "Keep on truckin'. We're nearly a year and a half removed from the official announcement of PS5 ports for popular PC haulage sims, American Truck Simulator and Euro Truck Simulator 2 . Developer SCS Software has been somewhat quiet about these since then, although it has provided one or two updates on its progress. Well, today, the studio has opened up about these ports once more in an end-of-year message posted to social media: Read the full article on pushsquare.com",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-24T04:43:01+07:00"
+ },
+ {
+  "nguon": "PlayStation LifeStyle",
+  "tieu_de": "Upcoming PS5 Adventure Game Reveals Grappling Hook, EMP & More in New Trailer",
+  "url": "https://www.playstationlifestyle.net/2026/12/23/afterzero-the-last-drive-ps5-gameplay-trailer",
+  "ngay": "2026-12-24T04:23:19+07:00",
+  "the_loai": [
+   "News",
+   "PS5 News, Rumors, Trophies, Reviews, and More",
+   "3DClouds",
+   "AfterZero: The Last Drive",
+   "Entertainment and Gaming",
+   "Trailers",
+   "Video Game News"
+  ],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "A new single-player survival game is coming to PS5. Players will experience off-road exploration in the exploration-focused game, developed and published by 3DClouds. It was originally announced in October 2026. AfterZero: The Last Drive‘s latest gameplay trailer has showcased the Old Grizzly 4×4 vehicle that players can drive in the PlayStation 5 title. The upcoming […] The post Upcoming PS5 Adventure Game Reveals Grappling Hook, EMP & More in New Trailer appeared first on PlayStation LifeStyle .",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-24T04:43:01+07:00"
+ },
+ {
+  "nguon": "PlayStation LifeStyle",
+  "tieu_de": "Long-Awaited PS5 RPG Delayed Indefinitely, Reason Revealed in Statement",
+  "url": "https://www.playstationlifestyle.net/2026/12/23/inazuma-eleven-re-ps5-release-delay",
+  "ngay": "2026-12-24T04:17:47+07:00",
+  "the_loai": [
+   "News",
+   "PS5 News, Rumors, Trophies, Reviews, and More",
+   "Entertainment and Gaming",
+   "Inazuma Eleven",
+   "Inazuma Eleven RE",
+   "Level-5 Inc",
+   "PS5",
+   "RPG",
+   "Video Game News"
+  ],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "A highly anticipated RPG remake for PlayStation 5 will miss its previously scheduled 2026 launch window. Titled Inazuma Eleven RE, the game comes from Japanese developer Level-5. The company confirmed the delay in an official statement on December 23. It explained that it is reviewing several aspects of the upcoming remake. These include potential changes […] The post Long-Awaited PS5 RPG Delayed Indefinitely, Reason Revealed in Statement appeared first on PlayStation LifeStyle .",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-24T04:43:01+07:00"
  }
 ]
