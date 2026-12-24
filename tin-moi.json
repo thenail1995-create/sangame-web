@@ -1,54 +1,6 @@
 [
  {
   "nguon": "Gematsu",
-  "tieu_de": "Mega Man: Dual Override launches April 23, 2027",
-  "url": "https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027",
-  "ngay": "2026-12-17T05:11:50+07:00",
-  "the_loai": [
-   "PC",
-   "PS4",
-   "PS5",
-   "Switch",
-   "Switch 2",
-   "Xbox One",
-   "Xbox Series",
-   "Capcom",
-   "Clips",
-   "Mega Man: Dual Override",
-   "Release Dates",
-   "Screenshots",
-   "Trailers"
-  ],
-  "hot": true,
-  "ly_do_hot": "có từ khoá 'launches'",
-  "da_viet": false,
-  "tom_tat": "Mega Man: Dual Override will launch for PlayStation 5, Xbox Series, Switch 2, PlayStation 4, …",
-  "goi_y_ps": false,
-  "da_gui_viet": "2026-12-17T05:41:46+07:00"
- },
- {
-  "nguon": "Gematsu",
-  "tieu_de": "Marathon ‘Free Starter Edition’ announced",
-  "url": "https://www.gematsu.com/2026/12/marathon-free-starter-edition-announced",
-  "ngay": "2026-12-17T01:35:18+07:00",
-  "the_loai": [
-   "PC",
-   "PS5",
-   "Xbox Series",
-   "Bungie",
-   "FPS",
-   "Marathon",
-   "Shooter"
-  ],
-  "hot": true,
-  "ly_do_hot": "có từ khoá 'free'",
-  "da_viet": false,
-  "tom_tat": "Bungie has announced a “Free Starter Edition” of Marathon, which will launch alongside the game’s …",
-  "goi_y_ps": false,
-  "da_gui_viet": "2026-12-17T05:41:46+07:00"
- },
- {
-  "nguon": "Gematsu",
   "tieu_de": "Squadron 42 launches June 30, 2027",
   "url": "https://www.gematsu.com/2026/12/squadron-42-launches-june-30-2027",
   "ngay": "2026-12-16T23:04:56+07:00",
@@ -3155,7 +3107,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "Mustn't run away. SEGA's mashup kart racer Sonic Racing: CrossWorlds is keeping the ball rolling as its second season continues. Following on from the Godzilla DLC pack, which launched back in November, Sonic and co. will be introduced to the world of Evangelion in just a few weeks: Read the full article on pushsquare.com",
-  "goi_y_ps": true
+  "goi_y_ps": true,
+  "da_gui_viet": "2026-12-25T04:14:31+07:00"
  },
  {
   "nguon": "Push Square",
@@ -3288,7 +3241,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "A surprise hit 2020 action sandbox game has finally launched on the PS5, and console players are already in love. Fireworks Mania is a simulation game that lets you play with fireworks however you please, even if you want to blow things up. PS5 action sandbox game Fireworks Mania is described as an ‘explosive’ simulator […] The post Massively Popular 2020 Action Game Finally Out on PS5 appeared first on PlayStation LifeStyle .",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-25T04:14:31+07:00"
  },
  {
   "nguon": "PlayStation LifeStyle",
@@ -3619,7 +3573,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "Kiwi Walks has released the second official trailer and new screenshots for Shade of the …",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-25T04:14:31+07:00"
  },
  {
   "nguon": "Push Square",
@@ -3684,5 +3639,31 @@
   "tom_tat": "Rockstar energy. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of deputy editor Liam Croft . 5. Resident Evil Requiem Read the full article on pushsquare.com",
   "goi_y_ps": false,
   "da_gui_viet": "2026-12-24T22:57:20+07:00"
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "Game of the Year: Best PS5 Open World Game of 2026",
+  "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-open-world-game-of-2026",
+  "ngay": "2026-12-25T03:00:00+07:00",
+  "the_loai": [],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "Take a wild guess. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 open world game of 2026 . Bronze Trophy: Assassin's Creed: Black Flag Resynced Read the full article on pushsquare.com",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-25T04:14:31+07:00"
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "Game of the Year: #8 - Marathon Shows Bungie Still Has the Sauce",
+  "url": "https://www.pushsquare.com/features/game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce",
+  "ngay": "2026-12-24T23:00:00+07:00",
+  "the_loai": [],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "Escape will make me God. Bungie has a way of subverting expectations. Nobody could have guessed that the iconic Halo series would be followed by Destiny , and as a massive Destiny fan, Marathon certainly wasn’t what I expected either. However, we’re lucky to have a developer that is always pushing the boundaries of its development team and the respective genres that it tackles. Taking inspiration from Escape from Tarkov, Marathon is a dense, dark, and deeply difficult take on the extraction shooter, and the most exciting multiplayer release of 2026. Read the full article on pushsquare.com",
+  "goi_y_ps": true,
+  "da_gui_viet": "2026-12-25T04:14:31+07:00"
  }
 ]
