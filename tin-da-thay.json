@@ -164,10 +164,6 @@
    "urn:uuid:9647386d-e875-4c2f-a2e2-70e4d54e325f"
   ],
   "gematsu": [
-   "https://www.gematsu.com/?p=1089995",
-   "https://www.gematsu.com/?p=1089989",
-   "https://www.gematsu.com/?p=1089948",
-   "https://www.gematsu.com/?p=1089938",
    "https://www.gematsu.com/?p=1089943",
    "https://www.gematsu.com/?p=1090166",
    "https://www.gematsu.com/?p=1090054",
@@ -463,14 +459,13 @@
    "https://www.gematsu.com/?p=1094489",
    "https://www.gematsu.com/?p=1094492",
    "https://www.gematsu.com/?p=1094512",
-   "https://www.gematsu.com/?p=1094471"
+   "https://www.gematsu.com/?p=1094471",
+   "https://www.gematsu.com/?p=1094603",
+   "https://www.gematsu.com/?p=1094587",
+   "https://www.gematsu.com/?p=1094497",
+   "https://www.gematsu.com/?p=1094590"
   ],
   "pushsquare": [
-   "https://www.pushsquare.com/#article-209618",
-   "https://www.pushsquare.com/#article-208968",
-   "https://www.pushsquare.com/#article-209628",
-   "https://www.pushsquare.com/#article-209615",
-   "https://www.pushsquare.com/#article-209642",
    "https://www.pushsquare.com/#article-209639",
    "https://www.pushsquare.com/#article-209682",
    "https://www.pushsquare.com/#article-209674",
@@ -765,7 +760,12 @@
    "https://www.pushsquare.com/#article-210743",
    "https://www.pushsquare.com/#article-210976",
    "https://www.pushsquare.com/#article-210985",
-   "https://www.pushsquare.com/#article-210983"
+   "https://www.pushsquare.com/#article-210983",
+   "https://www.pushsquare.com/#article-211006",
+   "https://www.pushsquare.com/#article-211007",
+   "https://www.pushsquare.com/#article-211005",
+   "https://www.pushsquare.com/#article-210997",
+   "https://www.pushsquare.com/#article-210575"
   ],
   "pslifestyle": [
    "https://www.playstationlifestyle.net/?p=939033",
@@ -1122,10 +1122,10 @@
  },
  "deals_ds": {
   "en-US": [
-   10000,
    9311,
    9311,
    9311,
+   9312,
    9312,
    9312,
    9312,
@@ -1136,7 +1136,7 @@
    9312
   ],
   "en-SG": [
-   6079,
+   6080,
    6080,
    6080,
    6080,
@@ -1172,5 +1172,5 @@
   "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition"
  ],
  "cho_gui": [],
- "lan_goi_viet": "2026-12-24T15:41:33+07:00"
+ "lan_goi_viet": "2026-12-24T22:57:20+07:00"
 }
