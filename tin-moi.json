@@ -1,43 +1,6 @@
 [
  {
   "nguon": "Push Square",
-  "tieu_de": "Silver Palace Tops 11 Million Downloads, Showers Players in Free Pulls",
-  "url": "https://www.pushsquare.com/news/2026/12/silver-palace-tops-11-million-downloads-showers-players-in-free-pulls",
-  "ngay": "2026-12-17T00:30:00+07:00",
-  "the_loai": [],
-  "hot": true,
-  "ly_do_hot": "có từ khoá 'free'",
-  "da_viet": false,
-  "tom_tat": "A successful first day. As a subtle reminder of how big these free-to-play RPGs are, Silver Palace has now topped 11 million downloads across PS5, PC, and mobile. That’s within its first 24-ish hours. The detective game, which blends fairytales with Sherlock Holmes-style deduction, has got off to the strongest possible start, then. It’s been helped by some great character designs and strong marketing. Read the full article on pushsquare.com",
-  "goi_y_ps": true,
-  "da_gui_viet": "2026-12-17T09:52:22+07:00"
- },
- {
-  "nguon": "Push Square",
-  "tieu_de": "Review: Professor Layton and the New World of Steam (PS5) - An Uneven But Enjoyable Puzzler",
-  "url": "https://www.pushsquare.com/reviews/ps5/professor-layton-and-the-new-world-of-steam",
-  "ngay": "2026-12-17T00:00:00+07:00",
-  "the_loai": [],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "The Ballad of Laytony. Professor Layton and the New World of Steam is the first mainline entry in the long running series for over a decade and the first ever to appear on a PlayStation console. Previous experience with the series is not a prerequisite to enjoying the game, but whether you enjoy it at all will largely come down to what you expect from it. Read the full article on pushsquare.com",
-  "goi_y_ps": true
- },
- {
-  "nguon": "Push Square",
-  "tieu_de": "Festive Cards from PS Studios and Beyond Bring Some Cheerful Holiday Spirit",
-  "url": "https://www.pushsquare.com/news/2026/12/festive-cards-from-ps-studios-and-beyond-bring-some-cheerful-holiday-spirit",
-  "ngay": "2026-12-16T23:00:00+07:00",
-  "the_loai": [],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "Season's greetings. Christmas is almost upon us, and PlayStation is keeping up its holiday tradition with dozens of festive greetings cards from PS Studios and many third-party partners. Always a jolly little mid-December treat, these are always fun to look through, especially when your favourite dev teams and publishers get in on the action. Read the full article on pushsquare.com",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Push Square",
   "tieu_de": "KOTOR's PS5 Remake Was Meant to Close The Game Awards, Xbox Leak Almost Led to Its Removal",
   "url": "https://www.pushsquare.com/news/2026/12/kotors-ps5-remake-was-meant-to-close-the-game-awards-xbox-leak-almost-led-to-its-removal",
   "ngay": "2026-12-16T22:30:00+07:00",
@@ -3666,5 +3629,52 @@
   "tom_tat": "The PlayStation Store is offering an acclaimed collection of classic Sonic games at a significant discount. Titled Sonic Origins, the compilation features remastered versions of four iconic platformers from the beloved franchise. Sonic Origins is now 70% off on the PlayStation Store, bringing its price down to $8.99. The offer runs through January 9, 2027, […] The post Classic Sonic PS4, PS5 Action Game Gets 70% Off in PlayStation Store Deal appeared first on PlayStation LifeStyle .",
   "goi_y_ps": false,
   "da_gui_viet": "2026-12-25T22:39:04+07:00"
+ },
+ {
+  "nguon": "Gematsu",
+  "tieu_de": "Sugar Lies for Switch launches April 28, 2027",
+  "url": "https://www.gematsu.com/2026/12/sugar-lies-for-switch-launches-april-28-2027",
+  "ngay": "2026-12-25T16:00:39+07:00",
+  "the_loai": [
+   "Switch",
+   "Kogado Studio",
+   "Release Dates",
+   "Sugar Lies",
+   "Visual Novel"
+  ],
+  "hot": true,
+  "ly_do_hot": "có từ khoá 'launches'",
+  "da_viet": false,
+  "tom_tat": "The Switch version of romance visual novel Sugar Lies will launch on April 28, 2027 …",
+  "goi_y_ps": false
+ },
+ {
+  "nguon": "Gematsu",
+  "tieu_de": "Nintendo acquires PUX Corporation",
+  "url": "https://www.gematsu.com/2026/12/nintendo-acquires-pux-corporation",
+  "ngay": "2026-12-24T15:00:40+07:00",
+  "the_loai": [
+   "Industry",
+   "Nintendo",
+   "PUX Corporation"
+  ],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "Nintendo has entered into a transfer agreement with Morpho for additional shares of of PUX …",
+  "goi_y_ps": false
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "Game of the Year: Best PS5 Art Direction of 2026",
+  "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-art-direction-of-2026",
+  "ngay": "2026-12-26T03:00:00+07:00",
+  "the_loai": [],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "Artfully done. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 art direction of 2026 . Bronze Trophy: Denshattack Read the full article on pushsquare.com",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-26T03:53:43+07:00"
  }
 ]
