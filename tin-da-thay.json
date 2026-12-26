@@ -164,8 +164,6 @@
    "urn:uuid:9647386d-e875-4c2f-a2e2-70e4d54e325f"
   ],
   "gematsu": [
-   "https://www.gematsu.com/?p=1090054",
-   "https://www.gematsu.com/?p=1090048",
    "https://www.gematsu.com/?p=1090128",
    "https://www.gematsu.com/?p=1089963",
    "https://www.gematsu.com/?p=1088038",
@@ -463,7 +461,9 @@
    "https://www.gematsu.com/?p=1094497",
    "https://www.gematsu.com/?p=1094590",
    "https://www.gematsu.com/?p=1094619",
-   "https://www.gematsu.com/?p=1094622"
+   "https://www.gematsu.com/?p=1094622",
+   "https://www.gematsu.com/?p=1094632",
+   "https://www.gematsu.com/?p=1094313"
   ],
   "pushsquare": [
    "https://www.pushsquare.com/#article-209687",
@@ -1172,5 +1172,5 @@
   "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition"
  ],
  "cho_gui": [],
- "lan_goi_viet": "2026-12-26T03:53:43+07:00"
+ "lan_goi_viet": "2026-12-26T14:12:15+07:00"
 }
