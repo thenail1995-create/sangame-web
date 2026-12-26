@@ -1,30 +1,6 @@
 [
  {
   "nguon": "Gematsu",
-  "tieu_de": "Gungrave G.O.R.E: Blood Heat launches March 25, 2027",
-  "url": "https://www.gematsu.com/2026/12/gungrave-gore-blood-heat-launches-march-25-2027",
-  "ngay": "2026-12-17T14:11:14+07:00",
-  "the_loai": [
-   "PC",
-   "PS5",
-   "Xbox Series",
-   "Clips",
-   "Gungrave G.O.R.E: Blood Heat",
-   "Release Dates",
-   "Shooter",
-   "Studio Iggymob",
-   "TPS",
-   "Trailers"
-  ],
-  "hot": true,
-  "ly_do_hot": "có từ khoá 'launches'",
-  "da_viet": false,
-  "tom_tat": "Gungrave G.O.R.E: Blood Heat, the fully rebuilt version of Gungrave G.O.R.E, will launch for PlayStation …",
-  "goi_y_ps": false,
-  "da_gui_viet": "2026-12-17T16:15:16+07:00"
- },
- {
-  "nguon": "Gematsu",
   "tieu_de": "The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero remakes announced",
   "url": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-in-the-sky-the-3rd-and-the-legend-of-heroes-trails-from-zero-remakes-announced",
   "ngay": "2026-12-17T12:01:32+07:00",
@@ -3663,5 +3639,18 @@
   "tom_tat": "Marvel fans can pick up an underrated tactical RPG featuring several superheroes for under $10 on the PlayStation Store. The post Underrated Marvel PS5 RPG Gets Massive 90% Discount on PlayStation Store appeared first on PlayStation LifeStyle .",
   "goi_y_ps": false,
   "da_gui_viet": "2026-12-27T01:58:00+07:00"
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "Feature: Going Platinum: I Don't Really Know Why I Bothered with Sonic Frontiers",
+  "url": "https://www.pushsquare.com/features/going-platinum-i-dont-really-know-why-i-bothered-with-sonic-frontiers",
+  "ngay": "2026-12-27T03:00:00+07:00",
+  "the_loai": [],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "But I did. Platinum Trophy #42: Sonic Frontiers Date Earned: 25th November 2022 Read the full article on pushsquare.com",
+  "goi_y_ps": true,
+  "da_gui_viet": "2026-12-27T05:43:00+07:00"
  }
 ]
