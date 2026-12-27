@@ -1,50 +1,6 @@
 [
  {
   "nguon": "Gematsu",
-  "tieu_de": "The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero remakes announced",
-  "url": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-in-the-sky-the-3rd-and-the-legend-of-heroes-trails-from-zero-remakes-announced",
-  "ngay": "2026-12-17T12:01:32+07:00",
-  "the_loai": [
-   "Industry",
-   "Promote",
-   "Falcom",
-   "Game Announce",
-   "RPG",
-   "Trails (series)",
-   "Trails from Zero",
-   "Trails in the Sky 3rd Chapter"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "Falcom has greenlit full-scale remakes of The Legend of Heroes: Trails in the Sky the …",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Gematsu",
-  "tieu_de": "The Legend of Heroes: Trails beyond the Horizon II announced for PS5, Switch 2, and PC",
-  "url": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-beyond-the-horizon-ii-announced-for-ps5-switch-2-and-pc",
-  "ngay": "2026-12-17T12:00:11+07:00",
-  "the_loai": [
-   "PC",
-   "Promote",
-   "PS5",
-   "Switch 2",
-   "Falcom",
-   "Game Announce",
-   "RPG",
-   "The Legend of Heroes: Trails beyond the Horizon II",
-   "Trails (series)"
-  ],
-  "hot": true,
-  "ly_do_hot": "có từ khoá 'Horizon'",
-  "da_viet": false,
-  "tom_tat": "Falcom has announced The Legend of Heroes: Trails beyond the Horizon II for PlayStation 5, …",
-  "goi_y_ps": false,
-  "da_gui_viet": "2026-12-17T16:15:16+07:00"
- },
- {
-  "nguon": "Gematsu",
   "tieu_de": "Melty Blood: Type Lumina shipments and digital sales top 700,000",
   "url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-700000",
   "ngay": "2026-12-17T11:21:28+07:00",
@@ -3652,5 +3608,31 @@
   "tom_tat": "But I did. Platinum Trophy #42: Sonic Frontiers Date Earned: 25th November 2022 Read the full article on pushsquare.com",
   "goi_y_ps": true,
   "da_gui_viet": "2026-12-27T05:43:00+07:00"
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "Rumour: Naughty Dog's Intergalactic PS5 Release Date Narrowed Down",
+  "url": "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down",
+  "ngay": "2026-12-27T20:00:00+07:00",
+  "the_loai": [],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "It's coming. Naughty Dog’s new game Intergalactic: The Heretic Prophet has always felt like it’s on course for a release next year, but “multiple sources” now claim it will launch specifically in Fall 2027. That’s according to reporting from Bonus XP , which would see the title deploying right in the thick of the hectic holiday schedule, anywhere from around early September to presumably before Thanksgiving on 25th November. Read the full article on pushsquare.com",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-27T22:40:33+07:00"
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "Game of the Year: Robert's Top 5 PS5 Games of 2026",
+  "url": "https://www.pushsquare.com/features/game-of-the-year-roberts-top-5-ps5-games-of-2026",
+  "ngay": "2026-12-27T18:00:00+07:00",
+  "the_loai": [],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "Love is a long, long road. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of assistant editor Robert Ramsey . 5. Trails beyond the Horizon Read the full article on pushsquare.com",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-27T22:40:33+07:00"
  }
 ]
