@@ -1,62 +1,5 @@
 [
  {
-  "nguon": "Gematsu",
-  "tieu_de": "DRAPLINE coming to Switch in 2027, version 1.1.0 update announced",
-  "url": "https://www.gematsu.com/2026/12/drapline-coming-to-switch-in-2027-version-1-1-0-update-announced",
-  "ngay": "2026-12-17T15:00:46+07:00",
-  "the_loai": [
-   "Switch",
-   "DRAPLINE",
-   "Kanawo",
-   "Release Dates",
-   "Vaka Game Magazine"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "Publisher and developer Vaka Game Magazine, and developer Kanawo will release “dragon daughter raising roguelite” …",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Push Square",
-  "tieu_de": "Until Dawn 2 Has Gone Gold, Meaning It's Ready for Prime Time on PS5 Next Month",
-  "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month",
-  "ngay": "2026-12-17T22:30:00+07:00",
-  "the_loai": [],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "Dead True. The next PS5 exclusive from PS Studios is not far away at all. In fact, you could say its proximity is frightening . Because it's a horror game, you know. Read the full article on pushsquare.com",
-  "goi_y_ps": false,
-  "da_gui_viet": "2026-12-19T22:11:50+07:00"
- },
- {
-  "nguon": "Push Square",
-  "tieu_de": "GTA 6 Is Already the PS5's Best-Selling Game in USA",
-  "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa",
-  "ngay": "2026-12-17T22:00:00+07:00",
-  "the_loai": [],
-  "hot": true,
-  "ly_do_hot": "có từ khoá 'GTA'",
-  "da_viet": false,
-  "tom_tat": "Biggest November on record for American gaming industry. It took just two weeks for GTA 6 to become the best-selling PS5 game in the United States, according to Circana data . That means, as of 28th November, it’s already outsold every other title on Sony’s current-gen console by dollar sales – both first-party and third-party. Unsurprisingly, it’s also 2026’s best-selling game so far. Read the full article on pushsquare.com",
-  "goi_y_ps": true,
-  "da_gui_viet": "2026-12-17T22:54:19+07:00"
- },
- {
-  "nguon": "Push Square",
-  "tieu_de": "Stranger Than Heaven Demo Punches onto PS5, Progress Carries to Next Month's Full Release",
-  "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heaven-demo-punches-onto-ps5-progress-carries-to-next-months-full-release",
-  "ngay": "2026-12-17T21:30:00+07:00",
-  "the_loai": [],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "A slice of Heaven. A playable demo for Stranger Than Heaven has arrived on PS5, letting players put RGG Studio's latest through its paces ahead of its full release next month. As its name suggests, the 'Prologue Demo' gives you access to the action game's opening, and yes, you can carry your progress over to the title proper. Read the full article on pushsquare.com",
-  "goi_y_ps": true,
-  "da_gui_viet": "2026-12-20T02:08:41+07:00"
- },
- {
   "nguon": "Push Square",
   "tieu_de": "Another Lies of P Sequel Trademark Hints at Setting, Protagonist",
   "url": "https://www.pushsquare.com/news/2026/12/another-lies-of-p-sequel-trademark-hints-at-setting-protagonist",
@@ -3339,7 +3282,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "Hack-and-slash action RPG The Awakener: Battle Tendency is now available for PlayStation 5 via PlayStation …",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-29T07:41:35+07:00"
  },
  {
   "nguon": "Gematsu",
@@ -3423,7 +3367,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "It's not sitting well. PS5 fans are fuming over a new global PS5 privacy policy which appears to suggest Sony can use your data to train AI tools. The document – sent out to players on Boxing Day but in effect since September 2026 – permits personal player information to be used to develop machine learning models. Read the full article on pushsquare.com",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-29T07:41:35+07:00"
  },
  {
   "nguon": "Push Square",
@@ -3459,7 +3404,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "A 2024 PS5 console-exclusive action game with an interesting premise is shutting down after being delisted from the PlayStation Store. Developed by Thirdverse, Soul Covenant is a VR game set in dystopian Japan. Its servers will close in the coming months. PS5 / PSVR2 action game Soul Covenant shutting down in March 2027 Soul Covenant […] The post 2024 PS5 Console Exclusive Action Game Shutting Down Already appeared first on PlayStation LifeStyle .",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-29T07:41:35+07:00"
  },
  {
   "nguon": "PlayStation LifeStyle",
@@ -3551,5 +3497,77 @@
   "da_viet": false,
   "tom_tat": "A number of PlayStation Portal users have reported that cloud streaming has been down for several hours at the time of this writing. The issue is affecting those who are directly streaming from the PlayStation cloud library, but Sony‘s official server status page doesn’t acknowledge any service issues. PlayStation Portal cloud streaming went down on […] The post PlayStation Portal Cloud Streaming Down for Many Players appeared first on PlayStation LifeStyle .",
   "goi_y_ps": false
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "Game of the Year: Best PS5 Story Game of 2026",
+  "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-story-game-of-2026",
+  "ngay": "2026-12-29T03:00:00+07:00",
+  "the_loai": [],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "Proper page turners. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 story game of 2026 . Bronze Trophy: The Blood of Dawnwalker Read the full article on pushsquare.com",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-29T07:41:35+07:00"
+ },
+ {
+  "nguon": "PlayStation LifeStyle",
+  "tieu_de": "GTA 6 Has a Rare Supercar & More Hidden at This Secret Location",
+  "url": "https://www.playstationlifestyle.net/2026/12/28/gta-6-hidden-supercar-free-mask-location",
+  "ngay": "2026-12-29T05:57:37+07:00",
+  "the_loai": [
+   "News",
+   "Entertainment and Gaming",
+   "Grand Theft Auto VI",
+   "GTA 6",
+   "Rockstar Games",
+   "Video Game News"
+  ],
+  "hot": true,
+  "ly_do_hot": "có từ khoá 'GTA'",
+  "da_viet": false,
+  "tom_tat": "GTA 6 features a luxurious supercar that most players may want to own right now in the open-world blockbuster. Now, one player has revealed the process to obtain this exclusive reward. Grand Theft Auto VI player xGarbett recently shared a gameplay clip on X, showing how one can find the hidden Pegassi Vitello, a two-door, high-performance […] The post GTA 6 Has a Rare Supercar & More Hidden at This Secret Location appeared first on PlayStation LifeStyle .",
+  "goi_y_ps": false
+ },
+ {
+  "nguon": "PlayStation LifeStyle",
+  "tieu_de": "GTA 6’s Vice City Call Center Hides a Wildly Realistic Detail",
+  "url": "https://www.playstationlifestyle.net/2026/12/28/gta-6-vice-city-call-center-easter-egg",
+  "ngay": "2026-12-29T01:57:03+07:00",
+  "the_loai": [
+   "News",
+   "Entertainment and Gaming",
+   "Grand Theft Auto: Vice City",
+   "GTA 6",
+   "Rockstar Games",
+   "Video Game News"
+  ],
+  "hot": true,
+  "ly_do_hot": "có từ khoá 'GTA'",
+  "da_viet": false,
+  "tom_tat": "GTA 6‘s latest discovery has surprised everyone with how much work Rockstar Games put into making the game feel absolutely real. The acclaimed open-world action-adventure game launched last month. A Grand Theft Auto VI player recently came across a working call center in Vice City’s fictional world. Shared on social media, the gameplay clip shows […] The post GTA 6’s Vice City Call Center Hides a Wildly Realistic Detail appeared first on PlayStation LifeStyle .",
+  "goi_y_ps": false
+ },
+ {
+  "nguon": "PlayStation LifeStyle",
+  "tieu_de": "Acclaimed PS5 Action Game Gets 75% Off on PlayStation Store",
+  "url": "https://www.playstationlifestyle.net/2026/12/28/world-war-z-year-1-edition-ps5-deal-75-percent-off",
+  "ngay": "2026-12-28T23:23:29+07:00",
+  "the_loai": [
+   "News",
+   "PS5 News, Rumors, Trophies, Reviews, and More",
+   "Entertainment and Gaming",
+   "PS5",
+   "Video Game News",
+   "World War Z",
+   "World War Z: Year 1 Edition"
+  ],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "PS5 players can now pick up one of the best-known zombie shooters at a much lower price. The post Acclaimed PS5 Action Game Gets 75% Off on PlayStation Store appeared first on PlayStation LifeStyle .",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-29T07:41:35+07:00"
  }
 ]
