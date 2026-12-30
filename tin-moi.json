@@ -1,27 +1,6 @@
 [
  {
   "nguon": "Gematsu",
-  "tieu_de": "Touhou Project fighting game Touhou Niku Danmaku announced for PC",
-  "url": "https://www.gematsu.com/2026/12/touhou-project-fighting-game-touhou-niku-danmaku-announced-for-pc",
-  "ngay": "2026-12-18T08:43:45+07:00",
-  "the_loai": [
-   "PC",
-   "Areazero",
-   "Clips",
-   "Fighting Games",
-   "Game Announce",
-   "Touhou Niku Danmaku",
-   "Touhou Project",
-   "Trailers"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "Areazero has announced Touhou Niku Danmaku, a fighting game featuring muscled-up versions of Touhou Project …",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Gematsu",
   "tieu_de": "Bounty Sisters 2 announced",
   "url": "https://www.gematsu.com/2026/12/bounty-sisters-2-announced",
   "ngay": "2026-12-18T08:16:16+07:00",
@@ -3565,5 +3544,25 @@
   "tom_tat": "An acclaimed PS5 sandbox game is now 80% off on the PlayStation Store. The action-adventure title is developed and published by Flashbulb. PlayStation 5 owners can currently get Trailmakers for just $5.99 via PS Store that usually costs $29.99. Players need to grab the deal quickly as the limited-time offer ends on January 8, 2027, […] The post Popular PS5 Action Game Is 80% Off on PlayStation Store appeared first on PlayStation LifeStyle .",
   "goi_y_ps": false,
   "da_gui_viet": "2026-12-30T05:08:33+07:00"
+ },
+ {
+  "nguon": "Gematsu",
+  "tieu_de": "StarToU ‘Stargazer Test’ begins January 11, 2027",
+  "url": "https://www.gematsu.com/2026/12/startou-stargazer-test-begins-january-11-2027",
+  "ngay": "2026-12-30T10:28:35+07:00",
+  "the_loai": [
+   "Smartphone",
+   "Betas",
+   "Clips",
+   "Elementa",
+   "StarToU",
+   "Trailers",
+   "V studio"
+  ],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "The “Stargazer Test” for story-rich 3D mobile idol management and rhythm game StarToU will begin …",
+  "goi_y_ps": false
  }
 ]

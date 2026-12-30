@@ -165,7 +165,6 @@
    "urn:uuid:9647386d-e875-4c2f-a2e2-70e4d54e325f"
   ],
   "gematsu": [
-   "https://www.gematsu.com/?p=1089006",
    "https://www.gematsu.com/?p=1088983",
    "https://www.gematsu.com/?p=1088999",
    "https://www.gematsu.com/?p=1088981",
@@ -464,7 +463,8 @@
    "https://www.gematsu.com/?p=1094682",
    "https://www.gematsu.com/?p=1094666",
    "https://www.gematsu.com/?p=1094679",
-   "https://www.gematsu.com/?p=1094691"
+   "https://www.gematsu.com/?p=1094691",
+   "https://www.gematsu.com/?p=1094670"
   ],
   "pushsquare": [
    "https://www.pushsquare.com/#article-209827",
@@ -1118,7 +1118,8 @@
    "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3n4wrhqluss2c",
    "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3n56dqcwoc22k",
    "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3n5azvrbjuc2l",
-   "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3n5db3wlfcs2n"
+   "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3n5db3wlfcs2n",
+   "at://did:plc:elj43u6btwgjlhencvmwvyoe/app.bsky.feed.post/3n5uviiyuoc2h"
   ]
  },
  "deals_ds": {
