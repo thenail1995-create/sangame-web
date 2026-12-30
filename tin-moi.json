@@ -1,24 +1,6 @@
 [
  {
   "nguon": "Gematsu",
-  "tieu_de": "The Legend of Zelda (Movie) Direct set for December 22",
-  "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-movie-direct-set-for-december-22",
-  "ngay": "2026-12-18T21:07:16+07:00",
-  "the_loai": [
-   "Industry",
-   "Nintendo",
-   "Nintendo Direct",
-   "Nintendo Direct: 2026.12.22",
-   "The Legend of Zelda Live-Action Movie"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "Nintendo will host a The Legend of Zelda (Movie) Direct on December 22 at 6:00 …",
-  "goi_y_ps": false
- },
- {
-  "nguon": "Gematsu",
   "tieu_de": "Muramasa: Revenant Blades ‘The Tale of the Rebellion / the Devil’s Daughter’ gameplay",
   "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-the-rebellion-the-devils-daughter-gameplay",
   "ngay": "2026-12-18T16:00:23+07:00",
@@ -3364,7 +3346,8 @@
   "ly_do_hot": "có từ khoá 'launches'",
   "da_viet": false,
   "tom_tat": "The version 3.5 update for Zenless Zone Zero, dubbed “In Our Times,” will launch on …",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-31T05:57:42+07:00"
  },
  {
   "nguon": "Gematsu",
@@ -3388,7 +3371,8 @@
   "ly_do_hot": "có từ khoá 'launches'",
   "da_viet": false,
   "tom_tat": "Arcade Archives 2 Kung-Fu Taikun will launch for PlayStation 5, Xbox Series, and Switch 2, and …",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-31T05:57:42+07:00"
  },
  {
   "nguon": "Gematsu",
@@ -3444,7 +3428,8 @@
   "ly_do_hot": "có từ khoá 'GTA'",
   "da_viet": false,
   "tom_tat": "Not-so hot together. GTA 6 may do its very best to fool you into thinking its open world is real, but like almost any game its systems are based on numbers changing in the background. Jason and Lucia’s relationship is one such example: do activities together and you’ll earn points, which will begin to decay when you spend time apart. This is how you end up Hot Together or going your separate ways, dramatically affecting the ending you receive . Read the full article on pushsquare.com",
-  "goi_y_ps": true
+  "goi_y_ps": true,
+  "da_gui_viet": "2026-12-31T05:57:42+07:00"
  },
  {
   "nguon": "Push Square",
@@ -3518,7 +3503,8 @@
   "ly_do_hot": "có từ khoá 'GTA'",
   "da_viet": false,
   "tom_tat": "A reliable Rockstar Games sleuth has unearthed a much-needed change included in an upcoming Grand Theft Auto VI (GTA 6) PS5 update. The game hasn’t received a patch since December 8, 2026, and we don’t yet know when the next one will be rolled out, but this leak suggests that Rockstar Games has been paying […] The post Incoming GTA 6 PS5 Update Leak Reveals Major Change appeared first on PlayStation LifeStyle .",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-31T05:57:42+07:00"
  },
  {
   "nguon": "PlayStation LifeStyle",
@@ -3540,6 +3526,19 @@
   "ly_do_hot": "có từ khoá 'PlayStation Plus'",
   "da_viet": false,
   "tom_tat": "PS5 and PS4 players have one last chance to check their 2026 PlayStation gaming stats through the official Wrap-Up. The activity typically ends before the new year, and you will no longer be able to check your stats or claim rewards once it concludes. How to check your gaming stats before PlayStation Wrap-Up 2026 ends For […] The post Last Chance to Check PlayStation Gaming Stats via Wrap-Up 2026 appeared first on PlayStation LifeStyle .",
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-31T05:57:42+07:00"
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "Game of the Year: Best PS5 Developer of 2026",
+  "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-developer-of-2026",
+  "ngay": "2026-12-31T03:00:00+07:00",
+  "the_loai": [],
+  "hot": false,
+  "ly_do_hot": "",
+  "da_viet": false,
+  "tom_tat": "Going the extra mile. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 developer of 2026 . Bronze Trophy: IO Interactive Read the full article on pushsquare.com",
   "goi_y_ps": false
  }
 ]
