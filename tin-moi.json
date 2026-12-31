@@ -1,31 +1,5 @@
 [
  {
-  "nguon": "Gematsu",
-  "tieu_de": "Muramasa: Revenant Blades ‘The Tale of the Rebellion / the Devil’s Daughter’ gameplay",
-  "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-the-rebellion-the-devils-daughter-gameplay",
-  "ngay": "2026-12-18T16:00:23+07:00",
-  "the_loai": [
-   "PC",
-   "PS5",
-   "Switch",
-   "Switch 2",
-   "Clips",
-   "Gameplay",
-   "Marvelous Europe",
-   "Marvelous USA",
-   "Muramasa: Revenant Blades",
-   "RPG",
-   "Trailers",
-   "Vanillaware"
-  ],
-  "hot": false,
-  "ly_do_hot": "",
-  "da_viet": false,
-  "tom_tat": "Publisher Marvelous and developer Vanillaware have released a new gameplay video of side-scrolling action RPG …",
-  "goi_y_ps": false,
-  "da_gui_viet": "2026-12-19T10:30:53+07:00"
- },
- {
   "nguon": "Push Square",
   "tieu_de": "Calling All Beat 'Em Up Fans! Toxic Crusaders Looks Like a Fun Time on PS5",
   "url": "https://www.pushsquare.com/news/2026/12/calling-all-beat-em-up-fans-toxic-crusaders-looks-like-a-fun-time-on-ps5",
@@ -3441,7 +3415,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "Gacha way I like it. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of big boss man Sammy Barker . 5. Arknights: Endfield Read the full article on pushsquare.com",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-31T10:36:19+07:00"
  },
  {
   "nguon": "PlayStation LifeStyle",
@@ -3483,7 +3458,8 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "An intriguing new Warhammer PS5 RPG has been delayed shortly before its January 2027 launch. Developer Owlcat Games has said that players will have to wait for Warhammer 40,000: Dark Heresy to bring the Scinitillan Inquisition to fans because it “needs a little bit more time in the oven to make sure it launches in the […] The post Anticipated Warhammer PS5 RPG Delayed Shortly Before Launch appeared first on PlayStation LifeStyle .",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-31T10:36:19+07:00"
  },
  {
   "nguon": "PlayStation LifeStyle",
@@ -3539,6 +3515,20 @@
   "ly_do_hot": "",
   "da_viet": false,
   "tom_tat": "Going the extra mile. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 developer of 2026 . Bronze Trophy: IO Interactive Read the full article on pushsquare.com",
-  "goi_y_ps": false
+  "goi_y_ps": false,
+  "da_gui_viet": "2026-12-31T10:36:19+07:00"
+ },
+ {
+  "nguon": "Push Square",
+  "tieu_de": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus",
+  "url": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus",
+  "ngay": "2026-12-31T07:00:00+07:00",
+  "the_loai": [],
+  "hot": true,
+  "ly_do_hot": "có từ khoá 'PS Plus'",
+  "da_viet": false,
+  "tom_tat": "Co-op mode available separately. As was the case with its previous game, dev Sucker Punch will be decoupling co-op spin-off Ghost of Yotei Legends and giving it away to all subscribers on PS Plus Essential . There’s no word just yet whether you’ll be able to purchase this separately, but it’s safe to assume you will, as Ghost of Tsushima Legends was flogged for $19.99/£15.99 on its own, as alluded to above. Read the full article on pushsquare.com",
+  "goi_y_ps": true,
+  "da_gui_viet": "2026-12-31T10:36:19+07:00"
  }
 ]
