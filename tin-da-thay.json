@@ -469,7 +469,6 @@
    "https://www.gematsu.com/?p=1094785"
   ],
   "pushsquare": [
-   "https://www.pushsquare.com/#article-209801",
    "https://www.pushsquare.com/#article-209785",
    "https://www.pushsquare.com/#article-209797",
    "https://www.pushsquare.com/#article-209787",
@@ -768,7 +767,8 @@
    "https://www.pushsquare.com/#article-211094",
    "https://www.pushsquare.com/#article-210725",
    "https://www.pushsquare.com/#article-210645",
-   "https://www.pushsquare.com/#article-211109"
+   "https://www.pushsquare.com/#article-211109",
+   "https://www.pushsquare.com/#article-210982"
   ],
   "pslifestyle": [
    "https://www.playstationlifestyle.net/?p=939248",
@@ -1150,7 +1150,7 @@
    6080,
    6080,
    6080,
-   6080,
+   6085,
    6085
   ]
  },
@@ -1176,5 +1176,5 @@
   "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition"
  ],
  "cho_gui": [],
- "lan_goi_viet": "2027-01-01T02:01:35+07:00"
+ "lan_goi_viet": "2027-01-01T07:20:52+07:00"
 }
